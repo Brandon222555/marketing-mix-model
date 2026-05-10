@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Marketing Mix Model Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0f172a;color:#e2e8f0;font-family:'Segoe UI',system-ui,sans-serif;padding:24px}
+  h1{font-size:1.6rem;font-weight:700;color:#f8fafc;margin-bottom:4px}
+  .subtitle{color:#94a3b8;font-size:.9rem;margin-bottom:24px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px}
+  .grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-bottom:24px}
+  .card{background:#1e293b;border-radius:12px;padding:20px;border:1px solid #334155}
+  .card h3{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:#64748b;margin-bottom:8px}
+  .kpi{font-size:1.9rem;font-weight:700;color:#f8fafc}
+  .kpi-sub{font-size:.82rem;color:#94a3b8;margin-top:4px}
+  .badge{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.72rem;font-weight:600}
+  .badge-green{background:#14532d;color:#4ade80}
+  .badge-blue{background:#1e3a5f;color:#60a5fa}
+  .badge-yellow{background:#451a03;color:#fbbf24}
+  canvas{max-height:280px}
+  .tab-row{display:flex;gap:8px;margin-bottom:16px}
+  .tab{padding:6px 16px;border-radius:6px;cursor:pointer;font-size:.83rem;border:1px solid #334155;background:#1e293b;color:#94a3b8;transition:.2s}
+  .tab.active{background:#3b82f6;color:#fff;border-color:#3b82f6}
+  table{width:100%;border-collapse:collapse;font-size:.84rem}
+  th{color:#64748b;font-weight:500;text-align:left;padding:8px 12px;border-bottom:1px solid #334155}
+  td{padding:8px 12px;border-bottom:1px solid #1e293b}
+  .up{color:#4ade80}.down{color:#f87171}.neutral{color:#94a3b8}
+  .bar-track{background:#1e293b;border-radius:4px;height:8px;overflow:hidden;margin-top:4px}
+  .bar-fill{height:100%;border-radius:4px;transition:.4s}
+</style>
+</head>
+<body>
+
+<h1>📺 Marketing Mix Model Dashboard</h1>
+<p class="subtitle">B2B SaaS · 104 weeks · Ridge Regression + Budget Optimizer &nbsp;|&nbsp;
+  <span class="badge badge-blue">R² = 0.699</span> &nbsp;
+  <span class="badge badge-green">MAPE = 4.81%</span> &nbsp;
+  <span class="badge badge-yellow">R² ceiling = 0.671 (6% noise floor)</span>
+</p>
+
+<!-- KPI row -->
+<div class="grid-4">
+  <div class="card">
+    <h3>Avg Weekly Revenue</h3>
+    <div class="kpi">$860K</div>
+    <div class="kpi-sub">104-week average</div>
+  </div>
+  <div class="card">
+    <h3>Total Media Spend</h3>
+    <div class="kpi">$9.96M</div>
+    <div class="kpi-sub">2 years · 4 channels</div>
+  </div>
+  <div class="card">
+    <h3>Top ROI Channel</h3>
+    <div class="kpi" style="color:#22c55e">Email</div>
+    <div class="kpi-sub">Highest estimated ROI</div>
+  </div>
+  <div class="card">
+    <h3>Budget Lift Available</h3>
+    <div class="kpi" style="color:#4ade80">+11.2%</div>
+    <div class="kpi-sub">Same budget, better mix</div>
+  </div>
+</div>
+
+<!-- Revenue over time + stacked decomp -->
+<div class="grid-2">
+  <div class="card">
+    <h3>Revenue: Actual vs Fitted</h3>
+    <canvas id="fitChart"></canvas>
+  </div>
+  <div class="card">
+    <h3>Revenue Decomposition (stacked)</h3>
+    <canvas id="stackChart"></canvas>
+  </div>
+</div>
+
+<!-- Spend vs Contribution + Optimizer -->
+<div class="grid-2">
+  <div class="card">
+    <h3>Channel Performance</h3>
+    <canvas id="perfChart"></canvas>
+  </div>
+  <div class="card">
+    <h3>Marginal ROI Curves</h3>
+    <canvas id="roiChart"></canvas>
+  </div>
+</div>
+
+<!-- Budget optimizer -->
+<div class="card" style="margin-bottom:24px">
+  <h3>Budget Optimizer — Optimal Spend Allocation</h3>
+  <div class="tab-row" style="margin-top:12px">
+    <div class="tab active" onclick="showScenario('reallocation',this)">Same Budget</div>
+    <div class="tab" onclick="showScenario('plus_20pct',this)">+20% Budget</div>
+    <div class="tab" onclick="showScenario('plus_50pct',this)">+50% Budget</div>
+  </div>
+  <div id="optimizerTable"></div>
+</div>
+
+<!-- Channel deep-dive table -->
+<div class="card">
+  <h3>Channel Summary Table</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Channel</th><th>Avg Spend/wk</th><th>Avg Contrib/wk</th>
+        <th>% Revenue</th><th>Est ROI</th><th>True ROI</th>
+        <th>Adstock Decay</th><th>Marginal ROI*</th>
+      </tr>
+    </thead>
+    <tbody id="summaryTable"></tbody>
+  </table>
+  <p style="color:#64748b;font-size:.75rem;margin-top:8px">* Marginal ROI at current spend level (steady-state weekly)</p>
+</div>
+
+<script>
+// ── Data ──────────────────────────────────────────────────────────────────────
+const channels  = ["paid_search","paid_social","email","tv_brand"];
+const labels    = ["Paid Search","Paid Social","Email","TV / Brand"];
+const colors    = ["#3b82f6","#8b5cf6","#22c55e","#f59e0b"];
+const alphaBg   = (hex,a) => hex+"BB";
+
+const weekly = [{"date": "2024-01-01", "revenue": 590791.57, "fitted": 563173.6, "residual": 27617.97, "baseline": 220871.22, "contrib_paid_search": 70878.38, "spend_paid_search": 30494.96, "contrib_paid_social": 80853.7, "spend_paid_social": 13837.85, "contrib_email": 91712.4, "spend_email": 5542.51, "contrib_tv_brand": 98857.9, "spend_tv_brand": 65636.32}, {"date": "2024-01-08", "revenue": 669502.88, "fitted": 707809.37, "residual": -38306.49, "baseline": 220871.22, "contrib_paid_search": 74592.85, "spend_paid_search": 23654.9, "contrib_paid_social": 119834.98, "spend_paid_social": 18358.19, "contrib_email": 131293.89, "spend_email": 10804.73, "contrib_tv_brand": 161216.43, "spend_tv_brand": 65169.09}, {"date": "2024-01-15", "revenue": 856818.08, "fitted": 826821.14, "residual": 29996.94, "baseline": 220871.22, "contrib_paid_search": 89026.62, "spend_paid_search": 32393.29, "contrib_paid_social": 184064.2, "spend_paid_social": 38518.67, "contrib_email": 101140.71, "spend_email": 5604.76, "contrib_tv_brand": 231718.4, "spend_tv_brand": 87546.21}, {"date": "2024-01-22", "revenue": 849931.87, "fitted": 851691.67, "residual": -1759.8, "baseline": 220871.22, "contrib_paid_search": 112025.0, "spend_paid_search": 45974.54, "contrib_paid_social": 172817.28, "spend_paid_social": 16368.18, "contrib_email": 102691.3, "spend_email": 6274.86, "contrib_tv_brand": 243286.87, "spend_tv_brand": 40507.28}, {"date": "2024-01-29", "revenue": 935153.24, "fitted": 847248.1, "residual": 87905.14, "baseline": 220871.22, "contrib_paid_search": 86239.57, "spend_paid_search": 22764.78, "contrib_paid_social": 167330.37, "spend_paid_social": 17061.52, "contrib_email": 101180.64, "spend_email": 6051.09, "contrib_tv_brand": 271626.29, "spend_tv_brand": 60222.81}, {"date": "2024-02-05", "revenue": 894199.51, "fitted": 825358.49, "residual": 68841.02, "baseline": 220871.22, "contrib_paid_search": 77855.88, "spend_paid_search": 22764.93, "contrib_paid_social": 158201.92, "spend_paid_social": 14451.92, "contrib_email": 98323.14, "spend_email": 5695.73, "contrib_tv_brand": 270106.33, "spend_tv_brand": 33205.63}, {"date": "2024-02-12", "revenue": 845946.24, "fitted": 836027.62, "residual": 9918.62, "baseline": 220871.22, "contrib_paid_search": 110464.3, "spend_paid_search": 47019.43, "contrib_paid_social": 131590.6, "spend_paid_social": 5746.92, "contrib_email": 89949.6, "spend_email": 4694.46, "contrib_tv_brand": 283151.91, "spend_tv_brand": 48588.13}, {"date": "2024-02-19", "revenue": 901948.89, "fitted": 841833.08, "residual": 60115.81, "baseline": 220871.22, "contrib_paid_search": 101906.83, "spend_paid_search": 33982.64, "contrib_paid_social": 137428.85, "spend_paid_social": 14802.46, "contrib_email": 98187.38, "spend_email": 5819.6, "contrib_tv_brand": 283438.8, "spend_tv_brand": 36995.4}, {"date": "2024-02-26", "revenue": 850201.28, "fitted": 818127.33, "residual": 32073.95, "baseline": 220871.22, "contrib_paid_search": 79745.56, "spend_paid_search": 20719.72, "contrib_paid_social": 142436.46, "spend_paid_social": 15458.6, "contrib_email": 86401.79, "spend_email": 4283.94, "contrib_tv_brand": 288672.3, "spend_tv_brand": 42396.98}, {"date": "2024-03-04", "revenue": 979494.2, "fitted": 924151.94, "residual": 55342.26, "baseline": 220871.22, "contrib_paid_search": 88511.59, "spend_paid_search": 31059.35, "contrib_paid_social": 218831.67, "spend_paid_social": 51401.7, "contrib_email": 89349.75, "spend_email": 4768.7, "contrib_tv_brand": 306587.71, "spend_tv_brand": 57166.82}, {"date": "2024-03-11", "revenue": 796981.75, "fitted": 865489.58, "residual": -68507.83, "baseline": 220871.22, "contrib_paid_search": 75438.1, "spend_paid_search": 20769.98, "contrib_paid_social": 189582.68, "spend_paid_social": 13624.5, "contrib_email": 87659.86, "spend_email": 4537.45, "contrib_tv_brand": 291937.73, "spend_tv_brand": 24482.22}, {"date": "2024-03-18", "revenue": 980685.96, "fitted": 945420.18, "residual": 35265.78, "baseline": 220871.22, "contrib_paid_search": 71295.22, "spend_paid_search": 20750.78, "contrib_paid_social": 178509.29, "spend_paid_social": 17441.0, "contrib_email": 92095.42, "spend_email": 5082.55, "contrib_tv_brand": 382649.03, "spend_tv_brand": 140374.21}, {"date": "2024-03-25", "revenue": 986435.8, "fitted": 936373.0, "residual": 50062.8, "baseline": 220871.22, "contrib_paid_search": 80791.71, "spend_paid_search": 27540.58, "contrib_paid_social": 165846.19, "spend_paid_social": 14741.91, "contrib_email": 113592.17, "spend_email": 7943.62, "contrib_tv_brand": 355271.71, "spend_tv_brand": 21873.35}, {"date": "2024-04-01", "revenue": 715575.06, "fitted": 802784.22, "residual": -87209.16, "baseline": 192061.93, "contrib_paid_search": 57574.44, "spend_paid_search": 11629.72, "contrib_paid_social": 143150.42, "spend_paid_social": 8362.11, "contrib_email": 80705.99, "spend_email": 3441.77, "contrib_tv_brand": 329291.44, "spend_tv_brand": 19305.04}, {"date": "2024-04-08", "revenue": 792111.41, "fitted": 871884.56, "residual": -79773.15, "baseline": 192061.93, "contrib_paid_search": 51527.25, "spend_paid_search": 12539.81, "contrib_paid_social": 170690.46, "spend_paid_social": 26561.47, "contrib_email": 96723.96, "spend_email": 5735.59, "contrib_tv_brand": 360880.96, "spend_tv_brand": 80137.67}, {"date": "2024-04-15", "revenue": 774872.85, "fitted": 885042.93, "residual": -110170.08, "baseline": 192061.93, "contrib_paid_search": 62992.06, "spend_paid_search": 19964.6, "contrib_paid_social": 176204.31, "spend_paid_social": 21845.98, "contrib_email": 80196.47, "spend_email": 3621.52, "contrib_tv_brand": 373588.15, "spend_tv_brand": 64320.41}, {"date": "2024-04-22", "revenue": 876801.31, "fitted": 898939.9, "residual": -22138.59, "baseline": 192061.93, "contrib_paid_search": 60638.95, "spend_paid_search": 16672.21, "contrib_paid_social": 180345.12, "spend_paid_social": 22277.25, "contrib_email": 86876.87, "spend_email": 4549.66, "contrib_tv_brand": 379017.04, "spend_tv_brand": 58168.93}, {"date": "2024-04-29", "revenue": 958410.8, "fitted": 911289.62, "residual": 47121.18, "baseline": 192061.93, "contrib_paid_search": 79096.77, "spend_paid_search": 28348.52, "contrib_paid_social": 155447.47, "spend_paid_social": 9519.63, "contrib_email": 100940.33, "spend_email": 6216.63, "contrib_tv_brand": 383743.11, "spend_tv_brand": 58316.6}, {"date": "2024-05-06", "revenue": 980211.92, "fitted": 908908.21, "residual": 71303.71, "baseline": 192061.93, "contrib_paid_search": 66912.18, "spend_paid_search": 17386.02, "contrib_paid_social": 184901.88, "spend_paid_social": 30248.52, "contrib_email": 93300.23, "spend_email": 5064.69, "contrib_tv_brand": 371731.98, "spend_tv_brand": 39707.15}, {"date": "2024-05-13", "revenue": 833026.97, "fitted": 834077.52, "residual": -1050.55, "baseline": 192061.93, "contrib_paid_search": 57532.85, "spend_paid_search": 14210.12, "contrib_paid_social": 153774.48, "spend_paid_social": 7441.89, "contrib_email": 83588.62, "spend_email": 4030.49, "contrib_tv_brand": 347119.65, "spend_tv_brand": 23348.36}, {"date": "2024-05-20", "revenue": 995148.08, "fitted": 884894.4, "residual": 110253.68, "baseline": 192061.93, "contrib_paid_search": 102595.39, "spend_paid_search": 44931.33, "contrib_paid_social": 162638.74, "spend_paid_social": 20115.26, "contrib_email": 85294.34, "spend_email": 4333.51, "contrib_tv_brand": 342303.99, "spend_tv_brand": 41861.32}, {"date": "2024-05-27", "revenue": 818940.74, "fitted": 913511.9, "residual": -94571.16, "baseline": 192061.93, "contrib_paid_search": 83224.66, "spend_paid_search": 22841.19, "contrib_paid_social": 216520.95, "spend_paid_social": 44847.96, "contrib_email": 97057.18, "spend_email": 5727.95, "contrib_tv_brand": 324647.17, "spend_tv_brand": 26644.49}, {"date": "2024-06-03", "revenue": 799585.48, "fitted": 888781.68, "residual": -89196.2, "baseline": 192061.93, "contrib_paid_search": 81445.56, "spend_paid_search": 25684.48, "contrib_paid_social": 178957.23, "spend_paid_social": 9141.11, "contrib_email": 86594.68, "spend_email": 4320.47, "contrib_tv_brand": 349722.27, "spend_tv_brand": 71804.8}, {"date": "2024-06-10", "revenue": 833457.38, "fitted": 845825.83, "residual": -12368.45, "baseline": 192061.93, "contrib_paid_search": 62187.59, "spend_paid_search": 14139.56, "contrib_paid_social": 158549.14, "spend_paid_social": 11301.11, "contrib_email": 93131.27, "spend_email": 5221.21, "contrib_tv_brand": 339895.91, "spend_tv_brand": 36621.85}, {"date": "2024-06-17", "revenue": 836788.07, "fitted": 826951.51, "residual": 9836.56, "baseline": 192061.93, "contrib_paid_search": 66261.24, "spend_paid_search": 20108.1, "contrib_paid_social": 155761.65, "spend_paid_social": 15766.32, "contrib_email": 92329.22, "spend_email": 5045.78, "contrib_tv_brand": 320537.47, "spend_tv_brand": 24375.56}, {"date": "2024-06-24", "revenue": 814389.58, "fitted": 812096.7, "residual": 2292.88, "baseline": 192061.93, "contrib_paid_search": 77184.14, "spend_paid_search": 26134.2, "contrib_paid_social": 144511.94, "spend_paid_social": 11661.73, "contrib_email": 86678.74, "spend_email": 4389.07, "contrib_tv_brand": 311659.95, "spend_tv_brand": 32984.84}, {"date": "2024-07-01", "revenue": 675007.24, "fitted": 778419.64, "residual": -103412.4, "baseline": 157490.78, "contrib_paid_search": 63577.77, "spend_paid_search": 15775.82, "contrib_paid_social": 125419.65, "spend_paid_social": 6908.26, "contrib_email": 111362.92, "spend_email": 7676.98, "contrib_tv_brand": 320568.51, "spend_tv_brand": 51246.04}, {"date": "2024-07-08", "revenue": 781345.63, "fitted": 781032.15, "residual": 313.48, "baseline": 157490.78, "contrib_paid_search": 80977.12, "spend_paid_search": 29053.97, "contrib_paid_social": 135654.72, "spend_paid_social": 15523.14, "contrib_email": 99265.82, "spend_email": 5675.86, "contrib_tv_brand": 307643.7, "spend_tv_brand": 28521.12}, {"date": "2024-07-15", "revenue": 676644.72, "fitted": 723991.51, "residual": -47346.79, "baseline": 157490.78, "contrib_paid_search": 71254.91, "spend_paid_search": 19660.67, "contrib_paid_social": 124696.25, "spend_paid_social": 8818.91, "contrib_email": 77757.05, "spend_email": 3334.79, "contrib_tv_brand": 292792.51, "spend_tv_brand": 24423.54}, {"date": "2024-07-22", "revenue": 794637.21, "fitted": 765924.75, "residual": 28712.46, "baseline": 157490.78, "contrib_paid_search": 72448.86, "spend_paid_search": 22246.8, "contrib_paid_social": 143736.07, "spend_paid_social": 19007.74, "contrib_email": 92091.13, "spend_email": 5189.97, "contrib_tv_brand": 300157.91, "spend_tv_brand": 46297.68}, {"date": "2024-07-29", "revenue": 770948.01, "fitted": 750578.45, "residual": 20369.56, "baseline": 157490.78, "contrib_paid_search": 68579.24, "spend_paid_search": 19652.28, "contrib_paid_social": 131517.84, "spend_paid_social": 9471.98, "contrib_email": 86575.17, "spend_email": 4380.14, "contrib_tv_brand": 306415.41, "spend_tv_brand": 46333.23}, {"date": "2024-08-05", "revenue": 808720.56, "fitted": 845349.96, "residual": -36629.4, "baseline": 157490.78, "contrib_paid_search": 115384.99, "spend_paid_search": 52446.16, "contrib_paid_social": 177341.19, "spend_paid_social": 32557.81, "contrib_email": 98731.15, "spend_email": 5929.41, "contrib_tv_brand": 296401.85, "spend_tv_brand": 29509.54}, {"date": "2024-08-12", "revenue": 760743.55, "fitted": 777567.94, "residual": -16824.39, "baseline": 157490.78, "contrib_paid_search": 90472.34, "spend_paid_search": 24865.39, "contrib_paid_social": 154872.98, "spend_paid_social": 10139.35, "contrib_email": 86315.82, "spend_email": 4267.1, "contrib_tv_brand": 288416.02, "spend_tv_brand": 30152.16}, {"date": "2024-08-19", "revenue": 706374.35, "fitted": 759563.06, "residual": -53188.71, "baseline": 157490.78, "contrib_paid_search": 68989.78, "spend_paid_search": 16375.58, "contrib_paid_social": 146578.35, "spend_paid_social": 12768.99, "contrib_email": 90336.98, "spend_email": 4886.57, "contrib_tv_brand": 296167.16, "spend_tv_brand": 45975.54}, {"date": "2024-08-26", "revenue": 778173.36, "fitted": 784076.07, "residual": -5902.71, "baseline": 157490.78, "contrib_paid_search": 90947.8, "spend_paid_search": 34740.07, "contrib_paid_social": 163852.24, "spend_paid_social": 22529.12, "contrib_email": 95970.5, "spend_email": 5531.37, "contrib_tv_brand": 275814.75, "spend_tv_brand": 16777.33}, {"date": "2024-09-02", "revenue": 782822.42, "fitted": 759040.47, "residual": 23781.95, "baseline": 192061.93, "contrib_paid_search": 67440.07, "spend_paid_search": 15341.14, "contrib_paid_social": 141214.03, "spend_paid_social": 8106.11, "contrib_email": 99716.38, "spend_email": 5945.23, "contrib_tv_brand": 258608.05, "spend_tv_brand": 17191.26}, {"date": "2024-09-09", "revenue": 704807.73, "fitted": 754677.0, "residual": -49869.27, "baseline": 192061.93, "contrib_paid_search": 79143.96, "spend_paid_search": 27178.37, "contrib_paid_social": 147846.3, "spend_paid_social": 16806.74, "contrib_email": 83443.48, "spend_email": 3932.91, "contrib_tv_brand": 252181.33, "spend_tv_brand": 25992.63}, {"date": "2024-09-16", "revenue": 758727.71, "fitted": 770394.65, "residual": -11666.94, "baseline": 192061.93, "contrib_paid_search": 56621.7, "spend_paid_search": 11415.91, "contrib_paid_social": 177965.81, "spend_paid_social": 28835.91, "contrib_email": 88278.66, "spend_email": 4676.44, "contrib_tv_brand": 255466.54, "spend_tv_brand": 35191.73}, {"date": "2024-09-23", "revenue": 708707.28, "fitted": 752779.49, "residual": -44072.21, "baseline": 192061.93, "contrib_paid_search": 55195.83, "spend_paid_search": 14696.38, "contrib_paid_social": 147378.01, "spend_paid_social": 6714.76, "contrib_email": 87633.22, "spend_email": 4546.91, "contrib_tv_brand": 270510.5, "spend_tv_brand": 48203.13}, {"date": "2024-09-30", "revenue": 796046.85, "fitted": 831928.88, "residual": -35882.03, "baseline": 192061.93, "contrib_paid_search": 75616.6, "spend_paid_search": 27048.2, "contrib_paid_social": 150632.96, "spend_paid_social": 16450.69, "contrib_email": 86176.49, "spend_email": 4387.55, "contrib_tv_brand": 327440.9, "spend_tv_brand": 96940.09}, {"date": "2024-10-07", "revenue": 914191.18, "fitted": 915388.87, "residual": -1197.69, "baseline": 215109.36, "contrib_paid_search": 91069.63, "spend_paid_search": 33591.14, "contrib_paid_social": 154007.13, "spend_paid_social": 17081.42, "contrib_email": 107441.44, "spend_email": 7117.3, "contrib_tv_brand": 347761.31, "spend_tv_brand": 66918.48}, {"date": "2024-10-14", "revenue": 846405.0, "fitted": 902695.72, "residual": -56290.72, "baseline": 215109.36, "contrib_paid_search": 85495.16, "spend_paid_search": 26773.78, "contrib_paid_social": 167260.97, "spend_paid_social": 22174.91, "contrib_email": 96862.74, "spend_email": 5421.83, "contrib_tv_brand": 337967.49, "spend_tv_brand": 36339.9}, {"date": "2024-10-21", "revenue": 834704.11, "fitted": 852985.78, "residual": -18281.67, "baseline": 215109.36, "contrib_paid_search": 79343.71, "spend_paid_search": 23869.86, "contrib_paid_social": 143417.05, "spend_paid_social": 8081.48, "contrib_email": 82673.03, "spend_email": 3885.54, "contrib_tv_brand": 332442.63, "spend_tv_brand": 39546.2}, {"date": "2024-10-28", "revenue": 768779.86, "fitted": 827660.9, "residual": -58881.04, "baseline": 215109.36, "contrib_paid_search": 74765.19, "spend_paid_search": 22163.22, "contrib_paid_social": 126898.44, "spend_paid_social": 7751.0, "contrib_email": 98996.56, "spend_email": 6007.51, "contrib_tv_brand": 311891.35, "spend_tv_brand": 21919.18}, {"date": "2024-11-04", "revenue": 915411.32, "fitted": 842973.76, "residual": 72437.56, "baseline": 215109.36, "contrib_paid_search": 59433.9, "spend_paid_search": 13838.67, "contrib_paid_social": 146043.81, "spend_paid_social": 19472.85, "contrib_email": 112159.51, "spend_email": 7643.6, "contrib_tv_brand": 310227.18, "spend_tv_brand": 39558.14}, {"date": "2024-11-11", "revenue": 818267.91, "fitted": 836627.06, "residual": -18359.15, "baseline": 215109.36, "contrib_paid_search": 63151.07, "spend_paid_search": 18745.21, "contrib_paid_social": 152043.0, "spend_paid_social": 17401.26, "contrib_email": 102889.24, "spend_email": 6146.8, "contrib_tv_brand": 303434.38, "spend_tv_brand": 33638.94}, {"date": "2024-11-18", "revenue": 790374.95, "fitted": 830240.53, "residual": -39865.58, "baseline": 215109.36, "contrib_paid_search": 67684.04, "spend_paid_search": 20793.08, "contrib_paid_social": 154659.91, "spend_paid_social": 17001.42, "contrib_email": 81597.28, "spend_email": 3689.77, "contrib_tv_brand": 311189.94, "spend_tv_brand": 48545.94}, {"date": "2024-11-25", "revenue": 869697.39, "fitted": 851441.98, "residual": 18255.41, "baseline": 215109.36, "contrib_paid_search": 95548.61, "spend_paid_search": 38157.59, "contrib_paid_social": 158096.77, "spend_paid_social": 17836.99, "contrib_email": 86909.65, "spend_email": 4538.48, "contrib_tv_brand": 295777.58, "spend_tv_brand": 24350.22}, {"date": "2024-12-02", "revenue": 836909.1, "fitted": 838284.15, "residual": -1375.05, "baseline": 192061.93, "contrib_paid_search": 89713.19, "spend_paid_search": 28683.53, "contrib_paid_social": 143645.02, "spend_paid_social": 10676.42, "contrib_email": 102622.38, "spend_email": 6441.88, "contrib_tv_brand": 310241.64, "spend_tv_brand": 54624.77}, {"date": "2024-12-09", "revenue": 843127.05, "fitted": 853553.86, "residual": -10426.81, "baseline": 192061.93, "contrib_paid_search": 61951.74, "spend_paid_search": 12350.05, "contrib_paid_social": 149358.44, "spend_paid_social": 16847.07, "contrib_email": 87404.81, "spend_email": 4340.13, "contrib_tv_brand": 362776.94, "spend_tv_brand": 100335.82}, {"date": "2024-12-16", "revenue": 910365.39, "fitted": 872580.89, "residual": 37784.5, "baseline": 192061.93, "contrib_paid_search": 79622.57, "spend_paid_search": 28460.28, "contrib_paid_social": 153907.85, "spend_paid_social": 17367.25, "contrib_email": 95163.79, "spend_email": 5464.11, "contrib_tv_brand": 351824.74, "spend_tv_brand": 37473.1}, {"date": "2024-12-23", "revenue": 837386.75, "fitted": 792132.7, "residual": 45254.05, "baseline": 124840.25, "contrib_paid_search": 73683.5, "spend_paid_search": 21431.1, "contrib_paid_social": 140532.79, "spend_paid_social": 10494.74, "contrib_email": 98817.99, "spend_email": 5837.86, "contrib_tv_brand": 354258.16, "spend_tv_brand": 50902.22}, {"date": "2024-12-30", "revenue": 804584.77, "fitted": 835856.39, "residual": -31271.62, "baseline": 124840.25, "contrib_paid_search": 67997.63, "spend_paid_search": 19069.82, "contrib_paid_social": 192984.51, "spend_paid_social": 38127.56, "contrib_email": 85325.13, "spend_email": 4153.92, "contrib_tv_brand": 364708.86, "spend_tv_brand": 60519.51}, {"date": "2025-01-06", "revenue": 897376.52, "fitted": 930121.39, "residual": -32744.87, "baseline": 220871.22, "contrib_paid_search": 86529.17, "spend_paid_search": 31930.01, "contrib_paid_social": 183837.97, "spend_paid_social": 19010.03, "contrib_email": 90697.9, "spend_email": 4940.83, "contrib_tv_brand": 348185.12, "spend_tv_brand": 31442.08}, {"date": "2025-01-13", "revenue": 906669.35, "fitted": 891760.25, "residual": 14909.1, "baseline": 220871.22, "contrib_paid_search": 100088.97, "spend_paid_search": 37760.96, "contrib_paid_social": 154937.9, "spend_paid_social": 8268.05, "contrib_email": 69215.22, "spend_email": 2614.79, "contrib_tv_brand": 346646.94, "spend_tv_brand": 45756.55}, {"date": "2025-01-20", "revenue": 801588.73, "fitted": 909839.56, "residual": -108250.83, "baseline": 220871.22, "contrib_paid_search": 101956.09, "spend_paid_search": 36284.4, "contrib_paid_social": 164872.07, "spend_paid_social": 20828.6, "contrib_email": 81616.63, "spend_email": 4073.74, "contrib_tv_brand": 340523.55, "spend_tv_brand": 40303.36}, {"date": "2025-01-27", "revenue": 791979.58, "fitted": 866656.57, "residual": -74676.99, "baseline": 220871.22, "contrib_paid_search": 75302.11, "spend_paid_search": 17871.17, "contrib_paid_social": 144542.78, "spend_paid_social": 9213.86, "contrib_email": 88770.58, "spend_email": 4753.7, "contrib_tv_brand": 337169.89, "spend_tv_brand": 42414.28}, {"date": "2025-02-03", "revenue": 924233.04, "fitted": 857098.26, "residual": 67134.78, "baseline": 220871.22, "contrib_paid_search": 73415.78, "spend_paid_search": 22091.45, "contrib_paid_social": 162069.56, "spend_paid_social": 22233.33, "contrib_email": 81854.0, "spend_email": 3895.73, "contrib_tv_brand": 318887.7, "spend_tv_brand": 25155.43}, {"date": "2025-02-10", "revenue": 980072.47, "fitted": 908132.6, "residual": 71939.87, "baseline": 220871.22, "contrib_paid_search": 82927.07, "spend_paid_search": 28542.13, "contrib_paid_social": 181447.56, "spend_paid_social": 26771.77, "contrib_email": 105770.64, "spend_email": 6930.42, "contrib_tv_brand": 317116.11, "spend_tv_brand": 40592.59}, {"date": "2025-02-17", "revenue": 889765.8, "fitted": 886085.18, "residual": 3680.62, "baseline": 220871.22, "contrib_paid_search": 97910.14, "spend_paid_search": 36932.57, "contrib_paid_social": 157151.97, "spend_paid_social": 9951.36, "contrib_email": 82577.64, "spend_email": 3756.21, "contrib_tv_brand": 327574.21, "spend_tv_brand": 53929.54}, {"date": "2025-02-24", "revenue": 969054.54, "fitted": 932884.39, "residual": 36170.15, "baseline": 220871.22, "contrib_paid_search": 78295.19, "spend_paid_search": 20639.49, "contrib_paid_social": 173530.99, "spend_paid_social": 24282.07, "contrib_email": 87352.79, "spend_email": 4578.76, "contrib_tv_brand": 372834.19, "spend_tv_brand": 95541.97}, {"date": "2025-03-03", "revenue": 971209.87, "fitted": 949669.19, "residual": 21540.68, "baseline": 220871.22, "contrib_paid_search": 76103.95, "spend_paid_search": 23210.67, "contrib_paid_social": 170718.24, "spend_paid_social": 18438.5, "contrib_email": 92476.67, "spend_email": 5132.46, "contrib_tv_brand": 389499.1, "spend_tv_brand": 71125.22}, {"date": "2025-03-10", "revenue": 1224161.79, "fitted": 1032701.88, "residual": 191459.91, "baseline": 220871.22, "contrib_paid_search": 63711.31, "spend_paid_search": 16060.16, "contrib_paid_social": 177841.49, "spend_paid_social": 22625.56, "contrib_email": 104776.6, "spend_email": 6670.48, "contrib_tv_brand": 465501.26, "spend_tv_brand": 145589.2}, {"date": "2025-03-17", "revenue": 1061447.45, "fitted": 1005158.22, "residual": 56289.23, "baseline": 220871.22, "contrib_paid_search": 58795.63, "spend_paid_search": 15493.08, "contrib_paid_social": 213139.25, "spend_paid_social": 38723.5, "contrib_email": 82411.24, "spend_email": 3751.91, "contrib_tv_brand": 429940.88, "spend_tv_brand": 25241.03}, {"date": "2025-03-24", "revenue": 1032959.39, "fitted": 1030015.89, "residual": 2943.5, "baseline": 220871.22, "contrib_paid_search": 88097.28, "spend_paid_search": 34601.12, "contrib_paid_social": 185113.77, "spend_paid_social": 13268.01, "contrib_email": 101264.14, "spend_email": 6309.59, "contrib_tv_brand": 434669.48, "spend_tv_brand": 67509.74}, {"date": "2025-03-31", "revenue": 977060.5, "fitted": 1001460.78, "residual": -24400.28, "baseline": 220871.22, "contrib_paid_search": 107770.46, "spend_paid_search": 43007.38, "contrib_paid_social": 160330.33, "spend_paid_social": 10290.1, "contrib_email": 92891.6, "spend_email": 5010.24, "contrib_tv_brand": 419597.17, "spend_tv_brand": 44651.36}, {"date": "2025-04-07", "revenue": 945045.62, "fitted": 998608.7, "residual": -53563.08, "baseline": 192061.93, "contrib_paid_search": 87103.32, "spend_paid_search": 24290.17, "contrib_paid_social": 142540.01, "spend_paid_social": 9614.7, "contrib_email": 84251.53, "spend_email": 4108.82, "contrib_tv_brand": 492651.91, "spend_tv_brand": 148823.53}, {"date": "2025-04-14", "revenue": 1030776.75, "fitted": 971794.62, "residual": 58982.13, "baseline": 192061.93, "contrib_paid_search": 99671.65, "spend_paid_search": 37348.36, "contrib_paid_social": 132034.46, "spend_paid_social": 9975.63, "contrib_email": 95038.94, "spend_email": 5484.13, "contrib_tv_brand": 452987.63, "spend_tv_brand": 24628.41}, {"date": "2025-04-21", "revenue": 921369.85, "fitted": 932130.24, "residual": -10760.39, "baseline": 192061.93, "contrib_paid_search": 91294.78, "spend_paid_search": 28891.0, "contrib_paid_social": 136776.77, "spend_paid_social": 14432.74, "contrib_email": 93804.56, "spend_email": 5203.08, "contrib_tv_brand": 418192.2, "spend_tv_brand": 24168.41}, {"date": "2025-04-28", "revenue": 830161.99, "fitted": 892159.88, "residual": -61997.89, "baseline": 192061.93, "contrib_paid_search": 74026.09, "spend_paid_search": 19313.96, "contrib_paid_social": 147595.96, "spend_paid_social": 17789.82, "contrib_email": 87232.28, "spend_email": 4434.41, "contrib_tv_brand": 391243.61, "spend_tv_brand": 27917.22}, {"date": "2025-05-05", "revenue": 849949.36, "fitted": 873569.52, "residual": -23620.16, "baseline": 192061.93, "contrib_paid_search": 83626.34, "spend_paid_search": 28888.22, "contrib_paid_social": 152548.02, "spend_paid_social": 17225.58, "contrib_email": 91953.7, "spend_email": 5070.29, "contrib_tv_brand": 353379.52, "spend_tv_brand": 11184.65}, {"date": "2025-05-12", "revenue": 858911.22, "fitted": 895695.88, "residual": -36784.66, "baseline": 192061.93, "contrib_paid_search": 110944.05, "spend_paid_search": 46251.34, "contrib_paid_social": 167533.27, "spend_paid_social": 22683.59, "contrib_email": 88716.62, "spend_email": 4629.16, "contrib_tv_brand": 336440.02, "spend_tv_brand": 29178.33}, {"date": "2025-05-19", "revenue": 942777.2, "fitted": 851416.42, "residual": 91360.78, "baseline": 192061.93, "contrib_paid_search": 88674.28, "spend_paid_search": 24644.29, "contrib_paid_social": 159770.65, "spend_paid_social": 15097.83, "contrib_email": 92461.76, "spend_email": 5114.82, "contrib_tv_brand": 318447.8, "spend_tv_brand": 25365.75}, {"date": "2025-05-26", "revenue": 968397.19, "fitted": 910960.6, "residual": 57436.59, "baseline": 192061.93, "contrib_paid_search": 112959.47, "spend_paid_search": 46746.21, "contrib_paid_social": 188776.54, "spend_paid_social": 31025.74, "contrib_email": 97556.04, "spend_email": 5707.97, "contrib_tv_brand": 319606.62, "spend_tv_brand": 43777.31}, {"date": "2025-06-02", "revenue": 835338.03, "fitted": 857371.58, "residual": -22033.55, "baseline": 192061.93, "contrib_paid_search": 64362.36, "spend_paid_search": 8766.85, "contrib_paid_social": 168943.33, "spend_paid_social": 13140.8, "contrib_email": 106639.57, "spend_email": 6866.41, "contrib_tv_brand": 325364.39, "spend_tv_brand": 49103.63}, {"date": "2025-06-09", "revenue": 1087133.96, "fitted": 1003981.08, "residual": 83152.88, "baseline": 192061.93, "contrib_paid_search": 89715.93, "spend_paid_search": 34731.14, "contrib_paid_social": 243319.85, "spend_paid_social": 58447.84, "contrib_email": 84030.04, "spend_email": 3903.5, "contrib_tv_brand": 394853.33, "spend_tv_brand": 123295.26}, {"date": "2025-06-16", "revenue": 1005253.41, "fitted": 1013133.47, "residual": -7880.06, "baseline": 192061.93, "contrib_paid_search": 83738.29, "spend_paid_search": 25885.8, "contrib_paid_social": 218568.56, "spend_paid_social": 20509.41, "contrib_email": 111045.46, "spend_email": 7660.25, "contrib_tv_brand": 407719.23, "spend_tv_brand": 70748.67}, {"date": "2025-06-23", "revenue": 871672.98, "fitted": 912186.16, "residual": -40513.18, "baseline": 192061.93, "contrib_paid_search": 76157.5, "spend_paid_search": 22181.82, "contrib_paid_social": 181644.44, "spend_paid_social": 9771.51, "contrib_email": 79802.13, "spend_email": 3383.87, "contrib_tv_brand": 382520.16, "spend_tv_brand": 28296.48}, {"date": "2025-06-30", "revenue": 961954.94, "fitted": 872284.05, "residual": 89670.89, "baseline": 192061.93, "contrib_paid_search": 79720.93, "spend_paid_search": 25934.66, "contrib_paid_social": 154634.39, "spend_paid_social": 8781.12, "contrib_email": 89430.57, "spend_email": 4850.5, "contrib_tv_brand": 356436.24, "spend_tv_brand": 23332.11}, {"date": "2025-07-07", "revenue": 848794.77, "fitted": 832226.35, "residual": 16568.42, "baseline": 157490.78, "contrib_paid_search": 56594.87, "spend_paid_search": 11289.22, "contrib_paid_social": 160879.82, "spend_paid_social": 19092.32, "contrib_email": 96618.4, "spend_email": 5624.33, "contrib_tv_brand": 360642.47, "spend_tv_brand": 53733.19}, {"date": "2025-07-14", "revenue": 753941.84, "fitted": 806160.49, "residual": -52218.65, "baseline": 157490.78, "contrib_paid_search": 69301.28, "spend_paid_search": 22897.03, "contrib_paid_social": 151824.5, "spend_paid_social": 13414.27, "contrib_email": 94657.37, "spend_email": 5289.04, "contrib_tv_brand": 332886.55, "spend_tv_brand": 18114.99}, {"date": "2025-07-21", "revenue": 897758.5, "fitted": 889453.93, "residual": 8304.57, "baseline": 157490.78, "contrib_paid_search": 82219.68, "spend_paid_search": 28838.78, "contrib_paid_social": 164414.67, "spend_paid_social": 21435.54, "contrib_email": 87151.36, "spend_email": 4414.52, "contrib_tv_brand": 398177.44, "spend_tv_brand": 120031.56}, {"date": "2025-07-28", "revenue": 929797.75, "fitted": 941985.85, "residual": -12188.1, "baseline": 157490.78, "contrib_paid_search": 109088.7, "spend_paid_search": 45151.95, "contrib_paid_social": 166455.71, "spend_paid_social": 19004.37, "contrib_email": 89655.14, "spend_email": 4796.15, "contrib_tv_brand": 419295.51, "spend_tv_brand": 81169.82}, {"date": "2025-08-04", "revenue": 823567.0, "fitted": 878484.8, "residual": -54917.8, "baseline": 157490.78, "contrib_paid_search": 81546.38, "spend_paid_search": 20319.23, "contrib_paid_social": 157683.71, "spend_paid_social": 14463.61, "contrib_email": 87631.05, "spend_email": 4530.52, "contrib_tv_brand": 394132.88, "spend_tv_brand": 30185.87}, {"date": "2025-08-11", "revenue": 869109.27, "fitted": 812992.98, "residual": 56116.29, "baseline": 157490.78, "contrib_paid_search": 68872.23, "spend_paid_search": 18092.15, "contrib_paid_social": 141327.21, "spend_paid_social": 9822.28, "contrib_email": 86672.23, "spend_email": 4444.04, "contrib_tv_brand": 358630.52, "spend_tv_brand": 14310.57}, {"date": "2025-08-18", "revenue": 958051.05, "fitted": 842531.11, "residual": 115519.94, "baseline": 157490.78, "contrib_paid_search": 68815.04, "spend_paid_search": 20453.89, "contrib_paid_social": 123653.25, "spend_paid_social": 7033.09, "contrib_email": 98713.84, "spend_email": 5926.05, "contrib_tv_brand": 393858.19, "spend_tv_brand": 90125.48}, {"date": "2025-08-25", "revenue": 807635.33, "fitted": 849846.73, "residual": -42211.4, "baseline": 157490.78, "contrib_paid_search": 92815.17, "spend_paid_search": 36054.68, "contrib_paid_social": 125654.83, "spend_paid_social": 11998.63, "contrib_email": 95519.2, "spend_email": 5370.07, "contrib_tv_brand": 378366.75, "spend_tv_brand": 37343.38}, {"date": "2025-09-01", "revenue": 984718.32, "fitted": 926154.32, "residual": 58564.0, "baseline": 192061.93, "contrib_paid_search": 88622.93, "spend_paid_search": 28513.46, "contrib_paid_social": 153614.74, "spend_paid_social": 23017.38, "contrib_email": 86708.29, "spend_email": 4352.96, "contrib_tv_brand": 405146.43, "spend_tv_brand": 84063.23}, {"date": "2025-09-08", "revenue": 857806.86, "fitted": 889876.79, "residual": -32069.93, "baseline": 192061.93, "contrib_paid_search": 74610.31, "spend_paid_search": 20226.06, "contrib_paid_social": 154897.78, "spend_paid_social": 16694.8, "contrib_email": 99173.76, "spend_email": 5985.61, "contrib_tv_brand": 369133.02, "spend_tv_brand": 15367.01}, {"date": "2025-09-15", "revenue": 848615.86, "fitted": 857773.15, "residual": -9157.29, "baseline": 192061.93, "contrib_paid_search": 86514.05, "spend_paid_search": 30697.55, "contrib_paid_social": 135158.07, "spend_paid_social": 8046.05, "contrib_email": 95144.05, "spend_email": 5316.94, "contrib_tv_brand": 348895.06, "spend_tv_brand": 27917.52}, {"date": "2025-09-22", "revenue": 836481.14, "fitted": 859691.0, "residual": -23209.86, "baseline": 192061.93, "contrib_paid_search": 82912.43, "spend_paid_search": 25989.87, "contrib_paid_social": 143270.48, "spend_paid_social": 16356.75, "contrib_email": 99159.58, "spend_email": 5882.67, "contrib_tv_brand": 342286.58, "spend_tv_brand": 40126.05}, {"date": "2025-09-29", "revenue": 845789.26, "fitted": 877537.09, "residual": -31747.83, "baseline": 192061.93, "contrib_paid_search": 97761.8, "spend_paid_search": 36830.78, "contrib_paid_social": 152241.41, "spend_paid_social": 18187.03, "contrib_email": 97925.51, "spend_email": 5670.99, "contrib_tv_brand": 337546.43, "spend_tv_brand": 41143.58}, {"date": "2025-10-06", "revenue": 846967.55, "fitted": 837960.02, "residual": 9007.53, "baseline": 215109.36, "contrib_paid_search": 75479.82, "spend_paid_search": 18879.08, "contrib_paid_social": 137382.54, "spend_paid_social": 9641.93, "contrib_email": 85950.58, "spend_email": 4236.08, "contrib_tv_brand": 324037.72, "spend_tv_brand": 30533.98}, {"date": "2025-10-13", "revenue": 818061.67, "fitted": 856368.36, "residual": -38306.69, "baseline": 215109.36, "contrib_paid_search": 73209.26, "spend_paid_search": 21929.02, "contrib_paid_social": 144180.29, "spend_paid_social": 16198.4, "contrib_email": 86731.73, "spend_email": 4470.06, "contrib_tv_brand": 337137.71, "spend_tv_brand": 58124.63}, {"date": "2025-10-20", "revenue": 852455.5, "fitted": 846094.74, "residual": 6360.76, "baseline": 215109.36, "contrib_paid_search": 71620.7, "spend_paid_search": 21370.95, "contrib_paid_social": 146382.37, "spend_paid_social": 15442.98, "contrib_email": 97792.2, "spend_email": 5806.03, "contrib_tv_brand": 315190.11, "spend_tv_brand": 21079.63}, {"date": "2025-10-27", "revenue": 798461.7, "fitted": 812419.36, "residual": -13957.66, "baseline": 215109.36, "contrib_paid_search": 58545.85, "spend_paid_search": 13921.99, "contrib_paid_social": 130672.02, "spend_paid_social": 8470.29, "contrib_email": 97618.6, "spend_email": 5649.19, "contrib_tv_brand": 310473.53, "spend_tv_brand": 36724.78}, {"date": "2025-11-03", "revenue": 830465.49, "fitted": 842198.36, "residual": -11732.87, "baseline": 215109.36, "contrib_paid_search": 78220.6, "spend_paid_search": 28143.71, "contrib_paid_social": 144493.37, "spend_paid_social": 17938.4, "contrib_email": 92245.05, "spend_email": 4979.14, "contrib_tv_brand": 312129.98, "spend_tv_brand": 42993.84}, {"date": "2025-11-10", "revenue": 825405.55, "fitted": 871648.12, "residual": -46242.57, "baseline": 215109.36, "contrib_paid_search": 83111.75, "spend_paid_search": 27751.72, "contrib_paid_social": 156738.13, "spend_paid_social": 19854.73, "contrib_email": 92838.2, "spend_email": 5118.71, "contrib_tv_brand": 323850.67, "spend_tv_brand": 54464.15}, {"date": "2025-11-17", "revenue": 873668.74, "fitted": 915023.9, "residual": -41355.16, "baseline": 215109.36, "contrib_paid_search": 80437.93, "spend_paid_search": 25051.19, "contrib_paid_social": 176437.45, "spend_paid_social": 25779.4, "contrib_email": 103242.27, "spend_email": 6455.75, "contrib_tv_brand": 339796.89, "spend_tv_brand": 61304.2}, {"date": "2025-11-24", "revenue": 909237.82, "fitted": 883195.06, "residual": 26042.76, "baseline": 215109.36, "contrib_paid_search": 76048.52, "spend_paid_search": 22760.83, "contrib_paid_social": 186828.89, "spend_paid_social": 25405.13, "contrib_email": 88357.67, "spend_email": 4442.08, "contrib_tv_brand": 316850.62, "spend_tv_brand": 20370.63}, {"date": "2025-12-01", "revenue": 800146.87, "fitted": 796930.59, "residual": 3216.28, "baseline": 192061.93, "contrib_paid_search": 60477.48, "spend_paid_search": 14192.7, "contrib_paid_social": 155288.17, "spend_paid_social": 7532.41, "contrib_email": 96155.91, "spend_email": 5578.15, "contrib_tv_brand": 292947.09, "spend_tv_brand": 15933.3}, {"date": "2025-12-08", "revenue": 778257.97, "fitted": 824961.67, "residual": -46703.7, "baseline": 192061.93, "contrib_paid_search": 67468.85, "spend_paid_search": 21128.39, "contrib_paid_social": 138716.85, "spend_paid_social": 9385.23, "contrib_email": 90618.65, "spend_email": 4801.84, "contrib_tv_brand": 336095.39, "spend_tv_brand": 86097.95}, {"date": "2025-12-15", "revenue": 849137.3, "fitted": 844116.35, "residual": 5020.95, "baseline": 192061.93, "contrib_paid_search": 70599.56, "spend_paid_search": 21797.39, "contrib_paid_social": 152447.35, "spend_paid_social": 19405.72, "contrib_email": 89920.98, "spend_email": 4786.99, "contrib_tv_brand": 339086.52, "spend_tv_brand": 48826.24}, {"date": "2025-12-22", "revenue": 795504.89, "fitted": 772771.84, "residual": 22733.05, "baseline": 124840.25, "contrib_paid_search": 65484.08, "spend_paid_search": 18137.2, "contrib_paid_social": 160274.72, "spend_paid_social": 19393.6, "contrib_email": 101298.22, "spend_email": 6228.86, "contrib_tv_brand": 320874.57, "spend_tv_brand": 25528.3}];
+
+const decomp = {
+  paid_search: {avg_contrib:79109, avg_spend:25304, est_roi:1.886, true_roi:3.2, adstock_decay:0.3},
+  paid_social: {avg_contrib:158322,avg_spend:17416, est_roi:2.803, true_roi:1.8, adstock_decay:0.6},
+  email:       {avg_contrib:92987, avg_spend:5181,  est_roi:11.559,true_roi:5.5, adstock_decay:0.1},
+  tv_brand:    {avg_contrib:335108,avg_spend:47826, est_roi:1.008, true_roi:1.2, adstock_decay:0.85},
+};
+
+const scenarios = {
+  reallocation: {budget:95727,   lift_pct:11.2,  lift_abs:76674,
+    optimal:{paid_search:957,  paid_social:17710, email:13880, tv_brand:63180}},
+  plus_20pct:   {budget:114872,  lift_pct:26.4,  lift_abs:180260,
+    optimal:{paid_search:1149, paid_social:19528, email:14933, tv_brand:79262}},
+  plus_50pct:   {budget:143591,  lift_pct:48.0,  lift_abs:328213,
+    optimal:{paid_search:1436, paid_social:22257, email:16513, tv_brand:103385}},
+};
+
+const current = {paid_search:25304, paid_social:17416, email:5181, tv_brand:47826};
+const marginalROIs = {paid_search:2.20, paid_social:5.51, email:8.81, tv_brand:5.85};
+
+// ── Fit chart ──────────────────────────────────────────────────────────────────
+const dates   = weekly.map(r=>r.date.slice(0,7)).filter((v,i,a)=>a.indexOf(v)===i); // monthly
+const revenue = weekly.map(r=>r.revenue);
+const fitted  = weekly.map(r=>r.fitted);
+
+new Chart(document.getElementById("fitChart"),{
+  type:"line",
+  data:{
+    labels: weekly.map(r=>r.date),
+    datasets:[
+      {label:"Actual Revenue",data:revenue,borderColor:"#94a3b8",borderWidth:1.5,
+       pointRadius:0,tension:0.3},
+      {label:"Fitted",data:fitted,borderColor:"#3b82f6",borderWidth:2,
+       pointRadius:0,tension:0.3},
+    ]
+  },
+  options:{
+    responsive:true,maintainAspectRatio:true,
+    plugins:{legend:{labels:{color:"#94a3b8",boxWidth:12}}},
+    scales:{
+      x:{ticks:{color:"#64748b",maxTicksLimit:8},grid:{color:"#1e293b"}},
+      y:{ticks:{color:"#64748b",callback:v=>"$"+(v/1000).toFixed(0)+"K"},grid:{color:"#334155"}}
+    }
+  }
+});
+
+// ── Stacked decomp ────────────────────────────────────────────────────────────
+// Sample every 4 weeks to reduce points
+const sampled = weekly.filter((_,i)=>i%4===0);
+new Chart(document.getElementById("stackChart"),{
+  type:"bar",
+  data:{
+    labels:sampled.map(r=>r.date),
+    datasets:[
+      {label:"Baseline",    data:sampled.map(r=>r.baseline),         backgroundColor:"#475569",stack:"s"},
+      {label:"Paid Search", data:sampled.map(r=>r.contrib_paid_search),backgroundColor:colors[0]+"AA",stack:"s"},
+      {label:"Paid Social", data:sampled.map(r=>r.contrib_paid_social),backgroundColor:colors[1]+"AA",stack:"s"},
+      {label:"Email",       data:sampled.map(r=>r.contrib_email),    backgroundColor:colors[2]+"AA",stack:"s"},
+      {label:"TV/Brand",    data:sampled.map(r=>r.contrib_tv_brand), backgroundColor:colors[3]+"AA",stack:"s"},
+    ]
+  },
+  options:{
+    responsive:true,maintainAspectRatio:true,
+    plugins:{legend:{labels:{color:"#94a3b8",boxWidth:10,font:{size:10}}}},
+    scales:{
+      x:{ticks:{color:"#64748b",maxTicksLimit:6},grid:{color:"#1e293b"},stacked:true},
+      y:{ticks:{color:"#64748b",callback:v=>"$"+(v/1000).toFixed(0)+"K"},grid:{color:"#334155"},stacked:true}
+    }
+  }
+});
+
+// ── Channel performance bar ───────────────────────────────────────────────────
+new Chart(document.getElementById("perfChart"),{
+  type:"bar",
+  data:{
+    labels,
+    datasets:[
+      {label:"Avg Spend/week",   data:channels.map(c=>decomp[c].avg_spend),   backgroundColor:colors.map(c=>c+"66"),borderColor:colors,borderWidth:2},
+      {label:"Avg Contrib/week", data:channels.map(c=>decomp[c].avg_contrib), backgroundColor:colors.map(c=>c+"CC"),borderColor:colors,borderWidth:2},
+    ]
+  },
+  options:{
+    responsive:true,maintainAspectRatio:true,
+    plugins:{legend:{labels:{color:"#94a3b8",boxWidth:12}}},
+    scales:{
+      x:{ticks:{color:"#64748b"},grid:{color:"#1e293b"}},
+      y:{ticks:{color:"#64748b",callback:v=>"$"+(v/1000).toFixed(0)+"K"},grid:{color:"#334155"}}
+    }
+  }
+});
+
+// ── Marginal ROI curve (simulate dimishing returns) ───────────────────────────
+function satCurve(spend, maxSpend, alpha) {
+  if(maxSpend===0) return 0;
+  return Math.pow(spend/maxSpend, alpha)*maxSpend;
+}
+const spendRange = Array.from({length:50},(_,i)=>(i+1)*2000);
+const roiDatasets = channels.map((ch,ci)=>{
+  const p = decomp[ch];
+  const maxAdstock = current[ch]*3; // rough max
+  const roiCurve = spendRange.map(s=>{
+    const r0 = satCurve(s,      maxAdstock, ch==="paid_search"?0.7:ch==="paid_social"?0.6:ch==="email"?0.5:0.8);
+    const r1 = satCurve(s+1000, maxAdstock, ch==="paid_search"?0.7:ch==="paid_social"?0.6:ch==="email"?0.5:0.8);
+    return (r1-r0)/1000 * p.est_roi * 3;
+  });
+  return {label:labels[ci],data:roiCurve,borderColor:colors[ci],borderWidth:2,pointRadius:0,tension:0.4};
+});
+
+new Chart(document.getElementById("roiChart"),{
+  type:"line",
+  data:{labels:spendRange,datasets:roiDatasets},
+  options:{
+    responsive:true,maintainAspectRatio:true,
+    plugins:{legend:{labels:{color:"#94a3b8",boxWidth:12}},
+      tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y.toFixed(2)}x ROI`}}},
+    scales:{
+      x:{title:{display:true,text:"Weekly Spend ($)",color:"#64748b"},
+         ticks:{color:"#64748b",maxTicksLimit:8,callback:v=>"$"+(v/1000).toFixed(0)+"K"},grid:{color:"#1e293b"}},
+      y:{title:{display:true,text:"Marginal ROI",color:"#64748b"},
+         ticks:{color:"#64748b",callback:v=>v.toFixed(1)+"x"},grid:{color:"#334155"}}
+    }
+  }
+});
+
+// ── Optimizer table ───────────────────────────────────────────────────────────
+function showScenario(key, el) {
+  document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));
+  el.classList.add("active");
+  const sc = scenarios[key];
+  let html = `
+  <div style="display:flex;gap:24px;margin-bottom:16px;margin-top:8px">
+    <div><span style="color:#94a3b8;font-size:.83rem">Total Budget</span>
+      <div style="font-size:1.2rem;font-weight:700">$${sc.budget.toLocaleString()}/wk</div></div>
+    <div><span style="color:#94a3b8;font-size:.83rem">Revenue Lift</span>
+      <div style="font-size:1.2rem;font-weight:700;color:#4ade80">+${sc.lift_pct}% ($${sc.lift_abs.toLocaleString()}/wk)</div></div>
+  </div>
+  <table><thead><tr><th>Channel</th><th>Current</th><th>Optimal</th><th>Change</th><th>% of Budget</th></tr></thead><tbody>`;
+  channels.forEach((ch,i)=>{
+    const cur = current[ch], opt = sc.optimal[ch], delta = opt-cur;
+    const pct = (opt/sc.budget*100).toFixed(1);
+    const arrow = delta>100?"▲":delta<-100?"▼":"—";
+    const cls   = delta>100?"up":delta<-100?"down":"neutral";
+    html+=`<tr>
+      <td style="color:${colors[i]};font-weight:600">${labels[i]}</td>
+      <td>$${cur.toLocaleString()}</td>
+      <td>$${opt.toLocaleString()}</td>
+      <td class="${cls}">${arrow} $${Math.abs(delta).toLocaleString()}</td>
+      <td>
+        <div style="display:flex;align-items:center;gap:8px">
+          <span>${pct}%</span>
+          <div class="bar-track" style="width:80px"><div class="bar-fill" style="width:${pct}%;background:${colors[i]}"></div></div>
+        </div>
+      </td>
+    </tr>`;
+  });
+  html+="</tbody></table>";
+  document.getElementById("optimizerTable").innerHTML=html;
+}
+showScenario("reallocation",document.querySelector(".tab.active"));
+
+// ── Summary table ─────────────────────────────────────────────────────────────
+const tbody = document.getElementById("summaryTable");
+channels.forEach((ch,i)=>{
+  const d = decomp[ch];
+  const totalRev = 859976;
+  const pct = (d.avg_contrib/totalRev*100).toFixed(1);
+  const mr = marginalROIs[ch];
+  const mrClass = mr>6?"up":mr<2?"down":"neutral";
+  tbody.innerHTML+=`<tr>
+    <td style="color:${colors[i]};font-weight:600">${labels[i]}</td>
+    <td>$${d.avg_spend.toLocaleString()}</td>
+    <td>$${d.avg_contrib.toLocaleString()}</td>
+    <td>${pct}%</td>
+    <td class="${d.est_roi>3?'up':d.est_roi<1.5?'down':'neutral'}">${d.est_roi.toFixed(2)}x</td>
+    <td style="color:#64748b">${d.true_roi}x</td>
+    <td>${d.adstock_decay}</td>
+    <td class="${mrClass}">${mr.toFixed(2)}x</td>
+  </tr>`;
+});
+</script>
+</body>
+</html>
