@@ -1,0 +1,6049 @@
+{
+  "current_spend": {
+    "paid_search": 25304.05,
+    "paid_social": 17416.09,
+    "email": 5181.2,
+    "tv_brand": 47825.72
+  },
+  "scenarios": {
+    "reallocation": {
+      "total_budget": 95727.06,
+      "optimal_spend": {
+        "paid_search": 957.27,
+        "paid_social": 17709.51,
+        "email": 13880.42,
+        "tv_brand": 63179.86
+      },
+      "weekly_revenue_lift": 76673.71,
+      "lift_pct": 11.21,
+      "history": [
+        {
+          "step": 1,
+          "budget_used": 478.64,
+          "best_channel": "email",
+          "marginal_roi": 58.0723,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 0.0,
+          "spend_email": 478.64,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 2,
+          "budget_used": 957.27,
+          "best_channel": "paid_social",
+          "marginal_roi": 38.2144,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 478.64,
+          "spend_email": 478.64,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 3,
+          "budget_used": 1435.91,
+          "best_channel": "email",
+          "marginal_roi": 24.4265,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 478.64,
+          "spend_email": 957.27,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 4,
+          "budget_used": 1914.54,
+          "best_channel": "paid_social",
+          "marginal_roi": 19.9504,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 957.27,
+          "spend_email": 957.27,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 5,
+          "budget_used": 2393.18,
+          "best_channel": "email",
+          "marginal_roi": 18.7883,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 957.27,
+          "spend_email": 1435.91,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 6,
+          "budget_used": 2871.81,
+          "best_channel": "tv_brand",
+          "marginal_roi": 18.217,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 957.27,
+          "spend_email": 1435.91,
+          "spend_tv_brand": 478.64
+        },
+        {
+          "step": 7,
+          "budget_used": 3350.45,
+          "best_channel": "paid_social",
+          "marginal_roi": 16.1812,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1435.91,
+          "spend_email": 1435.91,
+          "spend_tv_brand": 478.64
+        },
+        {
+          "step": 8,
+          "budget_used": 3829.08,
+          "best_channel": "email",
+          "marginal_roi": 15.8566,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1435.91,
+          "spend_email": 1914.54,
+          "spend_tv_brand": 478.64
+        },
+        {
+          "step": 9,
+          "budget_used": 4307.72,
+          "best_channel": "paid_social",
+          "marginal_roi": 14.1297,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1914.54,
+          "spend_email": 1914.54,
+          "spend_tv_brand": 478.64
+        },
+        {
+          "step": 10,
+          "budget_used": 4786.35,
+          "best_channel": "email",
+          "marginal_roi": 13.9788,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1914.54,
+          "spend_email": 2393.18,
+          "spend_tv_brand": 478.64
+        },
+        {
+          "step": 11,
+          "budget_used": 5264.99,
+          "best_channel": "tv_brand",
+          "marginal_roi": 13.5828,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1914.54,
+          "spend_email": 2393.18,
+          "spend_tv_brand": 957.27
+        },
+        {
+          "step": 12,
+          "budget_used": 5743.62,
+          "best_channel": "paid_social",
+          "marginal_roi": 12.7751,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2393.18,
+          "spend_email": 2393.18,
+          "spend_tv_brand": 957.27
+        },
+        {
+          "step": 13,
+          "budget_used": 6222.26,
+          "best_channel": "email",
+          "marginal_roi": 12.6429,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2393.18,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 957.27
+        },
+        {
+          "step": 14,
+          "budget_used": 6700.89,
+          "best_channel": "tv_brand",
+          "marginal_roi": 12.2393,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2393.18,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 1435.91
+        },
+        {
+          "step": 15,
+          "budget_used": 7179.53,
+          "best_channel": "paid_social",
+          "marginal_roi": 11.7891,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 1435.91
+        },
+        {
+          "step": 16,
+          "budget_used": 7658.16,
+          "best_channel": "email",
+          "marginal_roi": 11.6297,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 3350.45,
+          "spend_tv_brand": 1435.91
+        },
+        {
+          "step": 17,
+          "budget_used": 8136.8,
+          "best_channel": "tv_brand",
+          "marginal_roi": 11.4387,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 3350.45,
+          "spend_tv_brand": 1914.54
+        },
+        {
+          "step": 18,
+          "budget_used": 8615.44,
+          "best_channel": "paid_social",
+          "marginal_roi": 11.0272,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3350.45,
+          "spend_email": 3350.45,
+          "spend_tv_brand": 1914.54
+        },
+        {
+          "step": 19,
+          "budget_used": 9094.07,
+          "best_channel": "tv_brand",
+          "marginal_roi": 10.8773,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3350.45,
+          "spend_email": 3350.45,
+          "spend_tv_brand": 2393.18
+        },
+        {
+          "step": 20,
+          "budget_used": 9572.71,
+          "best_channel": "email",
+          "marginal_roi": 10.827,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3350.45,
+          "spend_email": 3829.08,
+          "spend_tv_brand": 2393.18
+        },
+        {
+          "step": 21,
+          "budget_used": 10051.34,
+          "best_channel": "tv_brand",
+          "marginal_roi": 10.4494,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3350.45,
+          "spend_email": 3829.08,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 22,
+          "budget_used": 10529.98,
+          "best_channel": "paid_social",
+          "marginal_roi": 10.414,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3829.08,
+          "spend_email": 3829.08,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 23,
+          "budget_used": 11008.61,
+          "best_channel": "paid_search",
+          "marginal_roi": 10.2399,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 3829.08,
+          "spend_email": 3829.08,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 24,
+          "budget_used": 11487.25,
+          "best_channel": "email",
+          "marginal_roi": 10.1706,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 3829.08,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 25,
+          "budget_used": 11965.88,
+          "best_channel": "tv_brand",
+          "marginal_roi": 10.1063,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 3829.08,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 3350.45
+        },
+        {
+          "step": 26,
+          "budget_used": 12444.52,
+          "best_channel": "paid_social",
+          "marginal_roi": 9.9059,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 4307.72,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 3350.45
+        },
+        {
+          "step": 27,
+          "budget_used": 12923.15,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.8214,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 4307.72,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 3829.08
+        },
+        {
+          "step": 28,
+          "budget_used": 13401.79,
+          "best_channel": "email",
+          "marginal_roi": 9.6209,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 4307.72,
+          "spend_email": 4786.35,
+          "spend_tv_brand": 3829.08
+        },
+        {
+          "step": 29,
+          "budget_used": 13880.42,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.5788,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 4307.72,
+          "spend_email": 4786.35,
+          "spend_tv_brand": 4307.72
+        },
+        {
+          "step": 30,
+          "budget_used": 14359.06,
+          "best_channel": "paid_social",
+          "marginal_roi": 9.4752,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 4786.35,
+          "spend_email": 4786.35,
+          "spend_tv_brand": 4307.72
+        },
+        {
+          "step": 31,
+          "budget_used": 14837.69,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.3683,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 4786.35,
+          "spend_email": 4786.35,
+          "spend_tv_brand": 4786.35
+        },
+        {
+          "step": 32,
+          "budget_used": 15316.33,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.1829,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 4786.35,
+          "spend_email": 4786.35,
+          "spend_tv_brand": 5264.99
+        },
+        {
+          "step": 33,
+          "budget_used": 15794.96,
+          "best_channel": "email",
+          "marginal_roi": 9.1517,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 4786.35,
+          "spend_email": 5264.99,
+          "spend_tv_brand": 5264.99
+        },
+        {
+          "step": 34,
+          "budget_used": 16273.6,
+          "best_channel": "paid_social",
+          "marginal_roi": 9.1037,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 5264.99,
+          "spend_email": 5264.99,
+          "spend_tv_brand": 5264.99
+        },
+        {
+          "step": 35,
+          "budget_used": 16752.24,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.0175,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 5264.99,
+          "spend_email": 5264.99,
+          "spend_tv_brand": 5743.62
+        },
+        {
+          "step": 36,
+          "budget_used": 17230.87,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.8685,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 5264.99,
+          "spend_email": 5264.99,
+          "spend_tv_brand": 6222.26
+        },
+        {
+          "step": 37,
+          "budget_used": 17709.51,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.7787,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5264.99,
+          "spend_tv_brand": 6222.26
+        },
+        {
+          "step": 38,
+          "budget_used": 18188.14,
+          "best_channel": "email",
+          "marginal_roi": 8.7451,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 6222.26
+        },
+        {
+          "step": 39,
+          "budget_used": 18666.78,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.7332,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 6700.89
+        },
+        {
+          "step": 40,
+          "budget_used": 19145.41,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.6094,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 7179.53
+        },
+        {
+          "step": 41,
+          "budget_used": 19624.05,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.4955,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 7658.16
+        },
+        {
+          "step": 42,
+          "budget_used": 20102.68,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.491,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6222.26,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 7658.16
+        },
+        {
+          "step": 43,
+          "budget_used": 20581.32,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.39,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6222.26,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 8136.8
+        },
+        {
+          "step": 44,
+          "budget_used": 21059.95,
+          "best_channel": "email",
+          "marginal_roi": 8.3883,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6222.26,
+          "spend_email": 6222.26,
+          "spend_tv_brand": 8136.8
+        },
+        {
+          "step": 45,
+          "budget_used": 21538.59,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.2919,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6222.26,
+          "spend_email": 6222.26,
+          "spend_tv_brand": 8615.44
+        },
+        {
+          "step": 46,
+          "budget_used": 22017.22,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.2339,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6700.89,
+          "spend_email": 6222.26,
+          "spend_tv_brand": 8615.44
+        },
+        {
+          "step": 47,
+          "budget_used": 22495.86,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.2004,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6700.89,
+          "spend_email": 6222.26,
+          "spend_tv_brand": 9094.07
+        },
+        {
+          "step": 48,
+          "budget_used": 22974.49,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.1146,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6700.89,
+          "spend_email": 6222.26,
+          "spend_tv_brand": 9572.71
+        },
+        {
+          "step": 49,
+          "budget_used": 23453.13,
+          "best_channel": "email",
+          "marginal_roi": 8.0719,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6700.89,
+          "spend_email": 6700.89,
+          "spend_tv_brand": 9572.71
+        },
+        {
+          "step": 50,
+          "budget_used": 23931.76,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.0339,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 6700.89,
+          "spend_email": 6700.89,
+          "spend_tv_brand": 10051.34
+        },
+        {
+          "step": 51,
+          "budget_used": 24410.4,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.0021,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7179.53,
+          "spend_email": 6700.89,
+          "spend_tv_brand": 10051.34
+        },
+        {
+          "step": 52,
+          "budget_used": 24889.04,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.9578,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7179.53,
+          "spend_email": 6700.89,
+          "spend_tv_brand": 10529.98
+        },
+        {
+          "step": 53,
+          "budget_used": 25367.67,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.8858,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7179.53,
+          "spend_email": 6700.89,
+          "spend_tv_brand": 11008.61
+        },
+        {
+          "step": 54,
+          "budget_used": 25846.31,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.8176,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7179.53,
+          "spend_email": 6700.89,
+          "spend_tv_brand": 11487.25
+        },
+        {
+          "step": 55,
+          "budget_used": 26324.94,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.7916,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7658.16,
+          "spend_email": 6700.89,
+          "spend_tv_brand": 11487.25
+        },
+        {
+          "step": 56,
+          "budget_used": 26803.58,
+          "best_channel": "email",
+          "marginal_roi": 7.7889,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7658.16,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 11487.25
+        },
+        {
+          "step": 57,
+          "budget_used": 27282.21,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.7527,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7658.16,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 11965.88
+        },
+        {
+          "step": 58,
+          "budget_used": 27760.85,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.691,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7658.16,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 12444.52
+        },
+        {
+          "step": 59,
+          "budget_used": 28239.48,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.6321,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 7658.16,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 12923.15
+        },
+        {
+          "step": 60,
+          "budget_used": 28718.12,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.5994,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8136.8,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 12923.15
+        },
+        {
+          "step": 61,
+          "budget_used": 29196.75,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.5758,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8136.8,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 13401.79
+        },
+        {
+          "step": 62,
+          "budget_used": 29675.39,
+          "best_channel": "email",
+          "marginal_roi": 7.5336,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8136.8,
+          "spend_email": 7658.16,
+          "spend_tv_brand": 13401.79
+        },
+        {
+          "step": 63,
+          "budget_used": 30154.02,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.5219,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8136.8,
+          "spend_email": 7658.16,
+          "spend_tv_brand": 13880.42
+        },
+        {
+          "step": 64,
+          "budget_used": 30632.66,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.4702,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8136.8,
+          "spend_email": 7658.16,
+          "spend_tv_brand": 14359.06
+        },
+        {
+          "step": 65,
+          "budget_used": 31111.29,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.4227,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7658.16,
+          "spend_tv_brand": 14359.06
+        },
+        {
+          "step": 66,
+          "budget_used": 31589.93,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.4206,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7658.16,
+          "spend_tv_brand": 14837.69
+        },
+        {
+          "step": 67,
+          "budget_used": 32068.57,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.3729,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7658.16,
+          "spend_tv_brand": 15316.33
+        },
+        {
+          "step": 68,
+          "budget_used": 32547.2,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.327,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7658.16,
+          "spend_tv_brand": 15794.96
+        },
+        {
+          "step": 69,
+          "budget_used": 33025.84,
+          "best_channel": "email",
+          "marginal_roi": 7.302,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8615.44,
+          "spend_email": 8136.8,
+          "spend_tv_brand": 15794.96
+        },
+        {
+          "step": 70,
+          "budget_used": 33504.47,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.2828,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 8615.44,
+          "spend_email": 8136.8,
+          "spend_tv_brand": 16273.6
+        },
+        {
+          "step": 71,
+          "budget_used": 33983.11,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.2597,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9094.07,
+          "spend_email": 8136.8,
+          "spend_tv_brand": 16273.6
+        },
+        {
+          "step": 72,
+          "budget_used": 34461.74,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.2401,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9094.07,
+          "spend_email": 8136.8,
+          "spend_tv_brand": 16752.24
+        },
+        {
+          "step": 73,
+          "budget_used": 34940.38,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.1988,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9094.07,
+          "spend_email": 8136.8,
+          "spend_tv_brand": 17230.87
+        },
+        {
+          "step": 74,
+          "budget_used": 35419.01,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.159,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9094.07,
+          "spend_email": 8136.8,
+          "spend_tv_brand": 17709.51
+        },
+        {
+          "step": 75,
+          "budget_used": 35897.65,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.1204,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9094.07,
+          "spend_email": 8136.8,
+          "spend_tv_brand": 18188.14
+        },
+        {
+          "step": 76,
+          "budget_used": 36376.28,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.1085,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9572.71,
+          "spend_email": 8136.8,
+          "spend_tv_brand": 18188.14
+        },
+        {
+          "step": 77,
+          "budget_used": 36854.92,
+          "best_channel": "email",
+          "marginal_roi": 7.0904,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9572.71,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 18188.14
+        },
+        {
+          "step": 78,
+          "budget_used": 37333.55,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.083,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9572.71,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 18666.78
+        },
+        {
+          "step": 79,
+          "budget_used": 37812.19,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.0468,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9572.71,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 19145.41
+        },
+        {
+          "step": 80,
+          "budget_used": 38290.82,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.0117,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9572.71,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 19624.05
+        },
+        {
+          "step": 81,
+          "budget_used": 38769.46,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.9776,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 9572.71,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 20102.68
+        },
+        {
+          "step": 82,
+          "budget_used": 39248.09,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.9679,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10051.34,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 20102.68
+        },
+        {
+          "step": 83,
+          "budget_used": 39726.73,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.9445,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10051.34,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 20581.32
+        },
+        {
+          "step": 84,
+          "budget_used": 40205.37,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.9122,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10051.34,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 21059.95
+        },
+        {
+          "step": 85,
+          "budget_used": 40684.0,
+          "best_channel": "email",
+          "marginal_roi": 6.8963,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10051.34,
+          "spend_email": 9094.07,
+          "spend_tv_brand": 21059.95
+        },
+        {
+          "step": 86,
+          "budget_used": 41162.64,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.8809,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10051.34,
+          "spend_email": 9094.07,
+          "spend_tv_brand": 21538.59
+        },
+        {
+          "step": 87,
+          "budget_used": 41641.27,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.8504,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10051.34,
+          "spend_email": 9094.07,
+          "spend_tv_brand": 22017.22
+        },
+        {
+          "step": 88,
+          "budget_used": 42119.91,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.8365,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10529.98,
+          "spend_email": 9094.07,
+          "spend_tv_brand": 22017.22
+        },
+        {
+          "step": 89,
+          "budget_used": 42598.54,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.8207,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10529.98,
+          "spend_email": 9094.07,
+          "spend_tv_brand": 22495.86
+        },
+        {
+          "step": 90,
+          "budget_used": 43077.18,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.7917,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10529.98,
+          "spend_email": 9094.07,
+          "spend_tv_brand": 22974.49
+        },
+        {
+          "step": 91,
+          "budget_used": 43555.81,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.7635,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10529.98,
+          "spend_email": 9094.07,
+          "spend_tv_brand": 23453.13
+        },
+        {
+          "step": 92,
+          "budget_used": 44034.45,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.736,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10529.98,
+          "spend_email": 9094.07,
+          "spend_tv_brand": 23931.77
+        },
+        {
+          "step": 93,
+          "budget_used": 44513.08,
+          "best_channel": "email",
+          "marginal_roi": 6.7173,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 10529.98,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 23931.77
+        },
+        {
+          "step": 94,
+          "budget_used": 44991.72,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.7134,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11008.61,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 23931.77
+        },
+        {
+          "step": 95,
+          "budget_used": 45470.35,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.7091,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11008.61,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 24410.4
+        },
+        {
+          "step": 96,
+          "budget_used": 45948.99,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6829,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11008.61,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 24889.04
+        },
+        {
+          "step": 97,
+          "budget_used": 46427.62,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6572,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11008.61,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 25367.67
+        },
+        {
+          "step": 98,
+          "budget_used": 46906.26,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6321,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11008.61,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 25846.31
+        },
+        {
+          "step": 99,
+          "budget_used": 47384.89,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6076,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11008.61,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 26324.94
+        },
+        {
+          "step": 100,
+          "budget_used": 47863.53,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.5977,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 26324.94
+        },
+        {
+          "step": 101,
+          "budget_used": 48342.17,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5837,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 26803.58
+        },
+        {
+          "step": 102,
+          "budget_used": 48820.8,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5602,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9572.71,
+          "spend_tv_brand": 27282.21
+        },
+        {
+          "step": 103,
+          "budget_used": 49299.44,
+          "best_channel": "email",
+          "marginal_roi": 6.5515,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 27282.21
+        },
+        {
+          "step": 104,
+          "budget_used": 49778.07,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5372,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 27760.85
+        },
+        {
+          "step": 105,
+          "budget_used": 50256.71,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5147,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 28239.48
+        },
+        {
+          "step": 106,
+          "budget_used": 50735.34,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4927,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 28718.12
+        },
+        {
+          "step": 107,
+          "budget_used": 51213.98,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.4887,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11965.88,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 28718.12
+        },
+        {
+          "step": 108,
+          "budget_used": 51692.61,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4711,
+          "spend_paid_search": 478.64,
+          "spend_paid_social": 11965.88,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 29196.75
+        },
+        {
+          "step": 109,
+          "budget_used": 52171.25,
+          "best_channel": "paid_search",
+          "marginal_roi": 6.4536,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 11965.88,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 29196.75
+        },
+        {
+          "step": 110,
+          "budget_used": 52649.88,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4499,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 11965.88,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 29675.39
+        },
+        {
+          "step": 111,
+          "budget_used": 53128.52,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4291,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 11965.88,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 30154.02
+        },
+        {
+          "step": 112,
+          "budget_used": 53607.15,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4088,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 11965.88,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 30632.66
+        },
+        {
+          "step": 113,
+          "budget_used": 54085.79,
+          "best_channel": "email",
+          "marginal_roi": 6.3975,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 11965.88,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 30632.66
+        },
+        {
+          "step": 114,
+          "budget_used": 54564.42,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3888,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 11965.88,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 31111.29
+        },
+        {
+          "step": 115,
+          "budget_used": 55043.06,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.3858,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12444.52,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 31111.29
+        },
+        {
+          "step": 116,
+          "budget_used": 55521.69,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3692,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12444.52,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 31589.93
+        },
+        {
+          "step": 117,
+          "budget_used": 56000.33,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3499,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12444.52,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 32068.57
+        },
+        {
+          "step": 118,
+          "budget_used": 56478.97,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.331,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12444.52,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 32547.2
+        },
+        {
+          "step": 119,
+          "budget_used": 56957.6,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3124,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12444.52,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 33025.84
+        },
+        {
+          "step": 120,
+          "budget_used": 57436.24,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2941,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12444.52,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 33504.47
+        },
+        {
+          "step": 121,
+          "budget_used": 57914.87,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.2883,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 33504.47
+        },
+        {
+          "step": 122,
+          "budget_used": 58393.51,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2762,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 33983.11
+        },
+        {
+          "step": 123,
+          "budget_used": 58872.14,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2585,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10529.98,
+          "spend_tv_brand": 34461.74
+        },
+        {
+          "step": 124,
+          "budget_used": 59350.78,
+          "best_channel": "email",
+          "marginal_roi": 6.2538,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12923.15,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 34461.74
+        },
+        {
+          "step": 125,
+          "budget_used": 59829.41,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2412,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12923.15,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 34940.38
+        },
+        {
+          "step": 126,
+          "budget_used": 60308.05,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2241,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12923.15,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 35419.01
+        },
+        {
+          "step": 127,
+          "budget_used": 60786.68,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2073,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 12923.15,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 35897.65
+        },
+        {
+          "step": 128,
+          "budget_used": 61265.32,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.1959,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13401.79,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 35897.65
+        },
+        {
+          "step": 129,
+          "budget_used": 61743.95,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1908,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13401.79,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 36376.28
+        },
+        {
+          "step": 130,
+          "budget_used": 62222.59,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1745,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13401.79,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 36854.92
+        },
+        {
+          "step": 131,
+          "budget_used": 62701.22,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1585,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13401.79,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 37333.55
+        },
+        {
+          "step": 132,
+          "budget_used": 63179.86,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1427,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13401.79,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 37812.19
+        },
+        {
+          "step": 133,
+          "budget_used": 63658.49,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1272,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13401.79,
+          "spend_email": 11008.61,
+          "spend_tv_brand": 38290.82
+        },
+        {
+          "step": 134,
+          "budget_used": 64137.13,
+          "best_channel": "email",
+          "marginal_roi": 6.1194,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13401.79,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 38290.82
+        },
+        {
+          "step": 135,
+          "budget_used": 64615.77,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1119,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13401.79,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 38769.46
+        },
+        {
+          "step": 136,
+          "budget_used": 65094.4,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.1081,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13880.42,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 38769.46
+        },
+        {
+          "step": 137,
+          "budget_used": 65573.04,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0968,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13880.42,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 39248.09
+        },
+        {
+          "step": 138,
+          "budget_used": 66051.67,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.082,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13880.42,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 39726.73
+        },
+        {
+          "step": 139,
+          "budget_used": 66530.31,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0674,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13880.42,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 40205.37
+        },
+        {
+          "step": 140,
+          "budget_used": 67008.94,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0529,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13880.42,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 40684.0
+        },
+        {
+          "step": 141,
+          "budget_used": 67487.58,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0387,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13880.42,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 41162.64
+        },
+        {
+          "step": 142,
+          "budget_used": 67966.21,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0247,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 13880.42,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 41641.27
+        },
+        {
+          "step": 143,
+          "budget_used": 68444.85,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.0244,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 41641.27
+        },
+        {
+          "step": 144,
+          "budget_used": 68923.48,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0108,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 42119.91
+        },
+        {
+          "step": 145,
+          "budget_used": 69402.12,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9972,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 42598.54
+        },
+        {
+          "step": 146,
+          "budget_used": 69880.75,
+          "best_channel": "email",
+          "marginal_roi": 5.9933,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 42598.54
+        },
+        {
+          "step": 147,
+          "budget_used": 70359.39,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9837,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 43077.18
+        },
+        {
+          "step": 148,
+          "budget_used": 70838.02,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9705,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 43555.81
+        },
+        {
+          "step": 149,
+          "budget_used": 71316.66,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9574,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 44034.45
+        },
+        {
+          "step": 150,
+          "budget_used": 71795.3,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.9447,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 44034.45
+        },
+        {
+          "step": 151,
+          "budget_used": 72273.93,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9444,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 44513.08
+        },
+        {
+          "step": 152,
+          "budget_used": 72752.57,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9317,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 44991.72
+        },
+        {
+          "step": 153,
+          "budget_used": 73231.2,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9191,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 45470.35
+        },
+        {
+          "step": 154,
+          "budget_used": 73709.84,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9066,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 45948.99
+        },
+        {
+          "step": 155,
+          "budget_used": 74188.47,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8943,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 46427.62
+        },
+        {
+          "step": 156,
+          "budget_used": 74667.11,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8822,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 11965.88,
+          "spend_tv_brand": 46906.26
+        },
+        {
+          "step": 157,
+          "budget_used": 75145.74,
+          "best_channel": "email",
+          "marginal_roi": 5.8747,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 46906.26
+        },
+        {
+          "step": 158,
+          "budget_used": 75624.38,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8702,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 14837.69,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 47384.89
+        },
+        {
+          "step": 159,
+          "budget_used": 76103.01,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.8685,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15316.33,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 47384.89
+        },
+        {
+          "step": 160,
+          "budget_used": 76581.65,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8584,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15316.33,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 47863.53
+        },
+        {
+          "step": 161,
+          "budget_used": 77060.28,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8466,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15316.33,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 48342.17
+        },
+        {
+          "step": 162,
+          "budget_used": 77538.92,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8351,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15316.33,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 48820.8
+        },
+        {
+          "step": 163,
+          "budget_used": 78017.55,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8237,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15316.33,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 49299.44
+        },
+        {
+          "step": 164,
+          "budget_used": 78496.19,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8124,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15316.33,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 49778.07
+        },
+        {
+          "step": 165,
+          "budget_used": 78974.82,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8012,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15316.33,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 50256.71
+        },
+        {
+          "step": 166,
+          "budget_used": 79453.46,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.7957,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 50256.71
+        },
+        {
+          "step": 167,
+          "budget_used": 79932.1,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7902,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 50735.34
+        },
+        {
+          "step": 168,
+          "budget_used": 80410.73,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7792,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 51213.98
+        },
+        {
+          "step": 169,
+          "budget_used": 80889.37,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7685,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12444.52,
+          "spend_tv_brand": 51692.61
+        },
+        {
+          "step": 170,
+          "budget_used": 81368.0,
+          "best_channel": "email",
+          "marginal_roi": 5.7628,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 51692.61
+        },
+        {
+          "step": 171,
+          "budget_used": 81846.64,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7578,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 52171.25
+        },
+        {
+          "step": 172,
+          "budget_used": 82325.27,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7472,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 52649.88
+        },
+        {
+          "step": 173,
+          "budget_used": 82803.91,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7368,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 53128.52
+        },
+        {
+          "step": 174,
+          "budget_used": 83282.54,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7265,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 53607.15
+        },
+        {
+          "step": 175,
+          "budget_used": 83761.18,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.7259,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16273.6,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 53607.15
+        },
+        {
+          "step": 176,
+          "budget_used": 84239.81,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7163,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16273.6,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 54085.79
+        },
+        {
+          "step": 177,
+          "budget_used": 84718.45,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7061,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16273.6,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 54564.42
+        },
+        {
+          "step": 178,
+          "budget_used": 85197.08,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6961,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16273.6,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 55043.06
+        },
+        {
+          "step": 179,
+          "budget_used": 85675.72,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6863,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16273.6,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 55521.69
+        },
+        {
+          "step": 180,
+          "budget_used": 86154.35,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6765,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16273.6,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 56000.33
+        },
+        {
+          "step": 181,
+          "budget_used": 86632.99,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6668,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16273.6,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 56478.97
+        },
+        {
+          "step": 182,
+          "budget_used": 87111.62,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.6589,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 56478.97
+        },
+        {
+          "step": 183,
+          "budget_used": 87590.26,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6572,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 56957.6
+        },
+        {
+          "step": 184,
+          "budget_used": 88068.9,
+          "best_channel": "email",
+          "marginal_roi": 5.6572,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 56957.6
+        },
+        {
+          "step": 185,
+          "budget_used": 88547.53,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6477,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 57436.24
+        },
+        {
+          "step": 186,
+          "budget_used": 89026.17,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6383,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 57914.87
+        },
+        {
+          "step": 187,
+          "budget_used": 89504.8,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.629,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 58393.51
+        },
+        {
+          "step": 188,
+          "budget_used": 89983.44,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6197,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 58872.14
+        },
+        {
+          "step": 189,
+          "budget_used": 90462.07,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6106,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 59350.78
+        },
+        {
+          "step": 190,
+          "budget_used": 90940.71,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6016,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 16752.24,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 59829.41
+        },
+        {
+          "step": 191,
+          "budget_used": 91419.34,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.5946,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 59829.41
+        },
+        {
+          "step": 192,
+          "budget_used": 91897.98,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5926,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 60308.05
+        },
+        {
+          "step": 193,
+          "budget_used": 92376.61,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5837,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 60786.68
+        },
+        {
+          "step": 194,
+          "budget_used": 92855.25,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.575,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 61265.32
+        },
+        {
+          "step": 195,
+          "budget_used": 93333.88,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5663,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 61743.95
+        },
+        {
+          "step": 196,
+          "budget_used": 93812.52,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5576,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13401.79,
+          "spend_tv_brand": 62222.59
+        },
+        {
+          "step": 197,
+          "budget_used": 94291.15,
+          "best_channel": "email",
+          "marginal_roi": 5.5571,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13880.42,
+          "spend_tv_brand": 62222.59
+        },
+        {
+          "step": 198,
+          "budget_used": 94769.79,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5491,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13880.42,
+          "spend_tv_brand": 62701.22
+        },
+        {
+          "step": 199,
+          "budget_used": 95248.42,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5406,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13880.42,
+          "spend_tv_brand": 63179.86
+        },
+        {
+          "step": 200,
+          "budget_used": 95727.06,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.5329,
+          "spend_paid_search": 957.27,
+          "spend_paid_social": 17709.51,
+          "spend_email": 13880.42,
+          "spend_tv_brand": 63179.86
+        }
+      ]
+    },
+    "plus_20pct": {
+      "total_budget": 114872.47,
+      "optimal_spend": {
+        "paid_search": 1148.72,
+        "paid_social": 19528.32,
+        "email": 14933.42,
+        "tv_brand": 79262.01
+      },
+      "weekly_revenue_lift": 180260.35,
+      "lift_pct": 26.35,
+      "history": [
+        {
+          "step": 1,
+          "budget_used": 574.36,
+          "best_channel": "email",
+          "marginal_roi": 58.0723,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 0.0,
+          "spend_email": 574.36,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 2,
+          "budget_used": 1148.72,
+          "best_channel": "paid_social",
+          "marginal_roi": 38.2144,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 574.36,
+          "spend_email": 574.36,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 3,
+          "budget_used": 1723.09,
+          "best_channel": "email",
+          "marginal_roi": 22.8844,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 574.36,
+          "spend_email": 1148.72,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 4,
+          "budget_used": 2297.45,
+          "best_channel": "paid_social",
+          "marginal_roi": 18.9399,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1148.72,
+          "spend_email": 1148.72,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 5,
+          "budget_used": 2871.81,
+          "best_channel": "tv_brand",
+          "marginal_roi": 18.217,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1148.72,
+          "spend_email": 1148.72,
+          "spend_tv_brand": 574.36
+        },
+        {
+          "step": 6,
+          "budget_used": 3446.17,
+          "best_channel": "email",
+          "marginal_roi": 17.4306,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1148.72,
+          "spend_email": 1723.09,
+          "spend_tv_brand": 574.36
+        },
+        {
+          "step": 7,
+          "budget_used": 4020.54,
+          "best_channel": "paid_social",
+          "marginal_roi": 15.24,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1723.09,
+          "spend_email": 1723.09,
+          "spend_tv_brand": 574.36
+        },
+        {
+          "step": 8,
+          "budget_used": 4594.9,
+          "best_channel": "email",
+          "marginal_roi": 14.6463,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1723.09,
+          "spend_email": 2297.45,
+          "spend_tv_brand": 574.36
+        },
+        {
+          "step": 9,
+          "budget_used": 5169.26,
+          "best_channel": "paid_social",
+          "marginal_roi": 13.2606,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2297.45,
+          "spend_email": 2297.45,
+          "spend_tv_brand": 574.36
+        },
+        {
+          "step": 10,
+          "budget_used": 5743.62,
+          "best_channel": "tv_brand",
+          "marginal_roi": 13.2369,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2297.45,
+          "spend_email": 2297.45,
+          "spend_tv_brand": 1148.72
+        },
+        {
+          "step": 11,
+          "budget_used": 6317.99,
+          "best_channel": "email",
+          "marginal_roi": 12.8794,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2297.45,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 1148.72
+        },
+        {
+          "step": 12,
+          "budget_used": 6892.35,
+          "best_channel": "paid_social",
+          "marginal_roi": 11.9651,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 1148.72
+        },
+        {
+          "step": 13,
+          "budget_used": 7466.71,
+          "best_channel": "tv_brand",
+          "marginal_roi": 11.8789,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 1723.09
+        },
+        {
+          "step": 14,
+          "budget_used": 8041.07,
+          "best_channel": "email",
+          "marginal_roi": 11.6297,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 3446.17,
+          "spend_tv_brand": 1723.09
+        },
+        {
+          "step": 15,
+          "budget_used": 8615.44,
+          "best_channel": "tv_brand",
+          "marginal_roi": 11.0818,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 3446.17,
+          "spend_tv_brand": 2297.45
+        },
+        {
+          "step": 16,
+          "budget_used": 9189.8,
+          "best_channel": "paid_social",
+          "marginal_roi": 11.0272,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3446.17,
+          "spend_email": 3446.17,
+          "spend_tv_brand": 2297.45
+        },
+        {
+          "step": 17,
+          "budget_used": 9764.16,
+          "best_channel": "email",
+          "marginal_roi": 10.6855,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3446.17,
+          "spend_email": 4020.54,
+          "spend_tv_brand": 2297.45
+        },
+        {
+          "step": 18,
+          "budget_used": 10338.52,
+          "best_channel": "tv_brand",
+          "marginal_roi": 10.5271,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3446.17,
+          "spend_email": 4020.54,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 19,
+          "budget_used": 10912.88,
+          "best_channel": "paid_social",
+          "marginal_roi": 10.3051,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 4020.54,
+          "spend_email": 4020.54,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 20,
+          "budget_used": 11487.25,
+          "best_channel": "paid_search",
+          "marginal_roi": 10.2399,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 4020.54,
+          "spend_email": 4020.54,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 21,
+          "budget_used": 12061.61,
+          "best_channel": "tv_brand",
+          "marginal_roi": 10.1063,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 4020.54,
+          "spend_email": 4020.54,
+          "spend_tv_brand": 3446.17
+        },
+        {
+          "step": 22,
+          "budget_used": 12635.97,
+          "best_channel": "email",
+          "marginal_roi": 9.9396,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 4020.54,
+          "spend_email": 4594.9,
+          "spend_tv_brand": 3446.17
+        },
+        {
+          "step": 23,
+          "budget_used": 13210.33,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.7699,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 4020.54,
+          "spend_email": 4594.9,
+          "spend_tv_brand": 4020.54
+        },
+        {
+          "step": 24,
+          "budget_used": 13784.7,
+          "best_channel": "paid_social",
+          "marginal_roi": 9.7255,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 4594.9,
+          "spend_email": 4594.9,
+          "spend_tv_brand": 4020.54
+        },
+        {
+          "step": 25,
+          "budget_used": 14359.06,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.4912,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 4594.9,
+          "spend_email": 4594.9,
+          "spend_tv_brand": 4594.9
+        },
+        {
+          "step": 26,
+          "budget_used": 14933.42,
+          "best_channel": "email",
+          "marginal_roi": 9.331,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 4594.9,
+          "spend_email": 5169.26,
+          "spend_tv_brand": 4594.9
+        },
+        {
+          "step": 27,
+          "budget_used": 15507.78,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.2544,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 4594.9,
+          "spend_email": 5169.26,
+          "spend_tv_brand": 5169.26
+        },
+        {
+          "step": 28,
+          "budget_used": 16082.15,
+          "best_channel": "paid_social",
+          "marginal_roi": 9.2461,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 5169.26,
+          "spend_email": 5169.26,
+          "spend_tv_brand": 5169.26
+        },
+        {
+          "step": 29,
+          "budget_used": 16656.51,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.0492,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 5169.26,
+          "spend_email": 5169.26,
+          "spend_tv_brand": 5743.62
+        },
+        {
+          "step": 30,
+          "budget_used": 17230.87,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.8685,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 5169.26,
+          "spend_email": 5169.26,
+          "spend_tv_brand": 6317.99
+        },
+        {
+          "step": 31,
+          "budget_used": 17805.23,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.8405,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5169.26,
+          "spend_tv_brand": 6317.99
+        },
+        {
+          "step": 32,
+          "budget_used": 18379.6,
+          "best_channel": "email",
+          "marginal_roi": 8.822,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 6317.99
+        },
+        {
+          "step": 33,
+          "budget_used": 18953.96,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.7076,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 6892.35
+        },
+        {
+          "step": 34,
+          "budget_used": 19528.32,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.5627,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 7466.71
+        },
+        {
+          "step": 35,
+          "budget_used": 20102.68,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.491,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6317.99,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 7466.71
+        },
+        {
+          "step": 36,
+          "budget_used": 20677.04,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.4312,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6317.99,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 8041.07
+        },
+        {
+          "step": 37,
+          "budget_used": 21251.41,
+          "best_channel": "email",
+          "marginal_roi": 8.3883,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6317.99,
+          "spend_email": 6317.99,
+          "spend_tv_brand": 8041.07
+        },
+        {
+          "step": 38,
+          "budget_used": 21825.77,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.311,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6317.99,
+          "spend_email": 6317.99,
+          "spend_tv_brand": 8615.44
+        },
+        {
+          "step": 39,
+          "budget_used": 22400.13,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.2004,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6317.99,
+          "spend_email": 6317.99,
+          "spend_tv_brand": 9189.8
+        },
+        {
+          "step": 40,
+          "budget_used": 22974.49,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.1856,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6892.35,
+          "spend_email": 6317.99,
+          "spend_tv_brand": 9189.8
+        },
+        {
+          "step": 41,
+          "budget_used": 23548.86,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.098,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6892.35,
+          "spend_email": 6317.99,
+          "spend_tv_brand": 9764.16
+        },
+        {
+          "step": 42,
+          "budget_used": 24123.22,
+          "best_channel": "email",
+          "marginal_roi": 8.0128,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6892.35,
+          "spend_email": 6892.35,
+          "spend_tv_brand": 9764.16
+        },
+        {
+          "step": 43,
+          "budget_used": 24697.58,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.0029,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 6892.35,
+          "spend_email": 6892.35,
+          "spend_tv_brand": 10338.52
+        },
+        {
+          "step": 44,
+          "budget_used": 25271.94,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.9155,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 7466.71,
+          "spend_email": 6892.35,
+          "spend_tv_brand": 10338.52
+        },
+        {
+          "step": 45,
+          "budget_used": 25846.31,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.9141,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 7466.71,
+          "spend_email": 6892.35,
+          "spend_tv_brand": 10912.88
+        },
+        {
+          "step": 46,
+          "budget_used": 26420.67,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.8309,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 7466.71,
+          "spend_email": 6892.35,
+          "spend_tv_brand": 11487.25
+        },
+        {
+          "step": 47,
+          "budget_used": 26995.03,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.7527,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 7466.71,
+          "spend_email": 6892.35,
+          "spend_tv_brand": 12061.61
+        },
+        {
+          "step": 48,
+          "budget_used": 27569.39,
+          "best_channel": "email",
+          "marginal_roi": 7.6837,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 7466.71,
+          "spend_email": 7466.71,
+          "spend_tv_brand": 12061.61
+        },
+        {
+          "step": 49,
+          "budget_used": 28143.76,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.679,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 7466.71,
+          "spend_email": 7466.71,
+          "spend_tv_brand": 12635.97
+        },
+        {
+          "step": 50,
+          "budget_used": 28718.12,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.6743,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8041.07,
+          "spend_email": 7466.71,
+          "spend_tv_brand": 12635.97
+        },
+        {
+          "step": 51,
+          "budget_used": 29292.48,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.6093,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8041.07,
+          "spend_email": 7466.71,
+          "spend_tv_brand": 13210.33
+        },
+        {
+          "step": 52,
+          "budget_used": 29866.84,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.5432,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8041.07,
+          "spend_email": 7466.71,
+          "spend_tv_brand": 13784.7
+        },
+        {
+          "step": 53,
+          "budget_used": 30441.21,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.4804,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8041.07,
+          "spend_email": 7466.71,
+          "spend_tv_brand": 14359.06
+        },
+        {
+          "step": 54,
+          "budget_used": 31015.57,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.4569,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7466.71,
+          "spend_tv_brand": 14359.06
+        },
+        {
+          "step": 55,
+          "budget_used": 31589.93,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.4206,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7466.71,
+          "spend_tv_brand": 14933.42
+        },
+        {
+          "step": 56,
+          "budget_used": 32164.29,
+          "best_channel": "email",
+          "marginal_roi": 7.392,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8615.44,
+          "spend_email": 8041.07,
+          "spend_tv_brand": 14933.42
+        },
+        {
+          "step": 57,
+          "budget_used": 32738.65,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.3636,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8615.44,
+          "spend_email": 8041.07,
+          "spend_tv_brand": 15507.78
+        },
+        {
+          "step": 58,
+          "budget_used": 33313.02,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.3091,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 8615.44,
+          "spend_email": 8041.07,
+          "spend_tv_brand": 16082.15
+        },
+        {
+          "step": 59,
+          "budget_used": 33887.38,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.2597,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9189.8,
+          "spend_email": 8041.07,
+          "spend_tv_brand": 16082.15
+        },
+        {
+          "step": 60,
+          "budget_used": 34461.74,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.257,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9189.8,
+          "spend_email": 8041.07,
+          "spend_tv_brand": 16656.51
+        },
+        {
+          "step": 61,
+          "budget_used": 35036.1,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.207,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9189.8,
+          "spend_email": 8041.07,
+          "spend_tv_brand": 17230.87
+        },
+        {
+          "step": 62,
+          "budget_used": 35610.47,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.159,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9189.8,
+          "spend_email": 8041.07,
+          "spend_tv_brand": 17805.23
+        },
+        {
+          "step": 63,
+          "budget_used": 36184.83,
+          "best_channel": "email",
+          "marginal_roi": 7.1313,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9189.8,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 17805.23
+        },
+        {
+          "step": 64,
+          "budget_used": 36759.19,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.1128,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9189.8,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 18379.6
+        },
+        {
+          "step": 65,
+          "budget_used": 37333.55,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.0796,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9764.16,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 18379.6
+        },
+        {
+          "step": 66,
+          "budget_used": 37907.92,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.0684,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9764.16,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 18953.96
+        },
+        {
+          "step": 67,
+          "budget_used": 38482.28,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.0256,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9764.16,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 19528.32
+        },
+        {
+          "step": 68,
+          "budget_used": 39056.64,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.9843,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9764.16,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 20102.68
+        },
+        {
+          "step": 69,
+          "budget_used": 39631.0,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.9445,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 9764.16,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 20677.04
+        },
+        {
+          "step": 70,
+          "budget_used": 40205.37,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.9143,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10338.52,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 20677.04
+        },
+        {
+          "step": 71,
+          "budget_used": 40779.73,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.9059,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10338.52,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 21251.41
+        },
+        {
+          "step": 72,
+          "budget_used": 41354.09,
+          "best_channel": "email",
+          "marginal_roi": 6.8963,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10338.52,
+          "spend_email": 9189.8,
+          "spend_tv_brand": 21251.41
+        },
+        {
+          "step": 73,
+          "budget_used": 41928.45,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.8686,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10338.52,
+          "spend_email": 9189.8,
+          "spend_tv_brand": 21825.77
+        },
+        {
+          "step": 74,
+          "budget_used": 42502.81,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.8325,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10338.52,
+          "spend_email": 9189.8,
+          "spend_tv_brand": 22400.13
+        },
+        {
+          "step": 75,
+          "budget_used": 43077.18,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.7975,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10338.52,
+          "spend_email": 9189.8,
+          "spend_tv_brand": 22974.49
+        },
+        {
+          "step": 76,
+          "budget_used": 43651.54,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.7635,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10338.52,
+          "spend_email": 9189.8,
+          "spend_tv_brand": 23548.86
+        },
+        {
+          "step": 77,
+          "budget_used": 44225.9,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.7617,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10912.88,
+          "spend_email": 9189.8,
+          "spend_tv_brand": 23548.86
+        },
+        {
+          "step": 78,
+          "budget_used": 44800.26,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.7306,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10912.88,
+          "spend_email": 9189.8,
+          "spend_tv_brand": 24123.22
+        },
+        {
+          "step": 79,
+          "budget_used": 45374.63,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6985,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10912.88,
+          "spend_email": 9189.8,
+          "spend_tv_brand": 24697.58
+        },
+        {
+          "step": 80,
+          "budget_used": 45948.99,
+          "best_channel": "email",
+          "marginal_roi": 6.6831,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10912.88,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 24697.58
+        },
+        {
+          "step": 81,
+          "budget_used": 46523.35,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6674,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10912.88,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 25271.94
+        },
+        {
+          "step": 82,
+          "budget_used": 47097.71,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6371,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 10912.88,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 25846.31
+        },
+        {
+          "step": 83,
+          "budget_used": 47672.08,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.6203,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 25846.31
+        },
+        {
+          "step": 84,
+          "budget_used": 48246.44,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6076,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 26420.67
+        },
+        {
+          "step": 85,
+          "budget_used": 48820.8,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5789,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 26995.03
+        },
+        {
+          "step": 86,
+          "budget_used": 49395.16,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5509,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 27569.39
+        },
+        {
+          "step": 87,
+          "budget_used": 49969.53,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5237,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 28143.76
+        },
+        {
+          "step": 88,
+          "budget_used": 50543.89,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4971,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 28718.12
+        },
+        {
+          "step": 89,
+          "budget_used": 51118.25,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.4887,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12061.61,
+          "spend_email": 9764.16,
+          "spend_tv_brand": 28718.12
+        },
+        {
+          "step": 90,
+          "budget_used": 51692.61,
+          "best_channel": "email",
+          "marginal_roi": 6.4886,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12061.61,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 28718.12
+        },
+        {
+          "step": 91,
+          "budget_used": 52266.97,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4711,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12061.61,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 29292.48
+        },
+        {
+          "step": 92,
+          "budget_used": 52841.34,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4457,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12061.61,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 29866.84
+        },
+        {
+          "step": 93,
+          "budget_used": 53415.7,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4209,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12061.61,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 30441.21
+        },
+        {
+          "step": 94,
+          "budget_used": 53990.06,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3967,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12061.61,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 31015.57
+        },
+        {
+          "step": 95,
+          "budget_used": 54564.42,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3731,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12061.61,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 31589.93
+        },
+        {
+          "step": 96,
+          "budget_used": 55138.79,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.3659,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12635.97,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 31589.93
+        },
+        {
+          "step": 97,
+          "budget_used": 55713.15,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3499,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12635.97,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 32164.29
+        },
+        {
+          "step": 98,
+          "budget_used": 56287.51,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3272,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12635.97,
+          "spend_email": 10338.52,
+          "spend_tv_brand": 32738.65
+        },
+        {
+          "step": 99,
+          "budget_used": 56861.87,
+          "best_channel": "email",
+          "marginal_roi": 6.3101,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12635.97,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 32738.65
+        },
+        {
+          "step": 100,
+          "budget_used": 57436.24,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.305,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12635.97,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 33313.02
+        },
+        {
+          "step": 101,
+          "budget_used": 58010.6,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2833,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12635.97,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 33887.38
+        },
+        {
+          "step": 102,
+          "budget_used": 58584.96,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.262,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 12635.97,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 34461.74
+        },
+        {
+          "step": 103,
+          "budget_used": 59159.32,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.2508,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 13210.33,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 34461.74
+        },
+        {
+          "step": 104,
+          "budget_used": 59733.69,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2412,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 13210.33,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 35036.1
+        },
+        {
+          "step": 105,
+          "budget_used": 60308.05,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2207,
+          "spend_paid_search": 574.36,
+          "spend_paid_social": 13210.33,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 35610.47
+        },
+        {
+          "step": 106,
+          "budget_used": 60882.41,
+          "best_channel": "paid_search",
+          "marginal_roi": 6.2078,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13210.33,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 35610.47
+        },
+        {
+          "step": 107,
+          "budget_used": 61456.77,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2007,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13210.33,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 36184.83
+        },
+        {
+          "step": 108,
+          "budget_used": 62031.13,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.181,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13210.33,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 36759.19
+        },
+        {
+          "step": 109,
+          "budget_used": 62605.5,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1617,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13210.33,
+          "spend_email": 10912.88,
+          "spend_tv_brand": 37333.55
+        },
+        {
+          "step": 110,
+          "budget_used": 63179.86,
+          "best_channel": "email",
+          "marginal_roi": 6.1456,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13210.33,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 37333.55
+        },
+        {
+          "step": 111,
+          "budget_used": 63754.22,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1427,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13210.33,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 37907.92
+        },
+        {
+          "step": 112,
+          "budget_used": 64328.58,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.1427,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13784.7,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 37907.92
+        },
+        {
+          "step": 113,
+          "budget_used": 64902.95,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1241,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13784.7,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 38482.28
+        },
+        {
+          "step": 114,
+          "budget_used": 65477.31,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1058,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13784.7,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 39056.64
+        },
+        {
+          "step": 115,
+          "budget_used": 66051.67,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0879,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13784.7,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 39631.0
+        },
+        {
+          "step": 116,
+          "budget_used": 66626.03,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0703,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13784.7,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 40205.37
+        },
+        {
+          "step": 117,
+          "budget_used": 67200.4,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0529,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 13784.7,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 40779.73
+        },
+        {
+          "step": 118,
+          "budget_used": 67774.76,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.0408,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 40779.73
+        },
+        {
+          "step": 119,
+          "budget_used": 68349.12,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0359,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 41354.09
+        },
+        {
+          "step": 120,
+          "budget_used": 68923.48,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0191,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 41928.45
+        },
+        {
+          "step": 121,
+          "budget_used": 69497.85,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0026,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 42502.81
+        },
+        {
+          "step": 122,
+          "budget_used": 70072.21,
+          "best_channel": "email",
+          "marginal_roi": 5.9933,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14359.06,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 42502.81
+        },
+        {
+          "step": 123,
+          "budget_used": 70646.57,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9864,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14359.06,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 43077.18
+        },
+        {
+          "step": 124,
+          "budget_used": 71220.93,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9705,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14359.06,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 43651.54
+        },
+        {
+          "step": 125,
+          "budget_used": 71795.29,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9548,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14359.06,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 44225.9
+        },
+        {
+          "step": 126,
+          "budget_used": 72369.66,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.9447,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14933.42,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 44225.9
+        },
+        {
+          "step": 127,
+          "budget_used": 72944.02,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9393,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14933.42,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 44800.26
+        },
+        {
+          "step": 128,
+          "budget_used": 73518.38,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9241,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14933.42,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 45374.63
+        },
+        {
+          "step": 129,
+          "budget_used": 74092.74,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9091,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14933.42,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 45948.99
+        },
+        {
+          "step": 130,
+          "budget_used": 74667.11,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8943,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14933.42,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 46523.35
+        },
+        {
+          "step": 131,
+          "budget_used": 75241.47,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8798,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14933.42,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 47097.71
+        },
+        {
+          "step": 132,
+          "budget_used": 75815.83,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8654,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 14933.42,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 47672.08
+        },
+        {
+          "step": 133,
+          "budget_used": 76390.19,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.8537,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12061.61,
+          "spend_tv_brand": 47672.08
+        },
+        {
+          "step": 134,
+          "budget_used": 76964.56,
+          "best_channel": "email",
+          "marginal_roi": 5.8518,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 47672.08
+        },
+        {
+          "step": 135,
+          "budget_used": 77538.92,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8513,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 48246.44
+        },
+        {
+          "step": 136,
+          "budget_used": 78113.28,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8374,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 48820.8
+        },
+        {
+          "step": 137,
+          "budget_used": 78687.64,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8237,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 49395.16
+        },
+        {
+          "step": 138,
+          "budget_used": 79262.01,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8101,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 49969.53
+        },
+        {
+          "step": 139,
+          "budget_used": 79836.37,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7968,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 50543.89
+        },
+        {
+          "step": 140,
+          "budget_used": 80410.73,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7836,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 51118.25
+        },
+        {
+          "step": 141,
+          "budget_used": 80985.09,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7706,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 15507.78,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 51692.61
+        },
+        {
+          "step": 142,
+          "budget_used": 81559.46,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.7674,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16082.15,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 51692.61
+        },
+        {
+          "step": 143,
+          "budget_used": 82133.82,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7578,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16082.15,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 52266.97
+        },
+        {
+          "step": 144,
+          "budget_used": 82708.18,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7451,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16082.15,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 52841.34
+        },
+        {
+          "step": 145,
+          "budget_used": 83282.54,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7327,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16082.15,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 53415.7
+        },
+        {
+          "step": 146,
+          "budget_used": 83856.9,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7203,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16082.15,
+          "spend_email": 12635.97,
+          "spend_tv_brand": 53990.06
+        },
+        {
+          "step": 147,
+          "budget_used": 84431.27,
+          "best_channel": "email",
+          "marginal_roi": 5.7199,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16082.15,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 53990.06
+        },
+        {
+          "step": 148,
+          "budget_used": 85005.63,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7082,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16082.15,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 54564.42
+        },
+        {
+          "step": 149,
+          "budget_used": 85579.99,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6961,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16082.15,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 55138.79
+        },
+        {
+          "step": 150,
+          "budget_used": 86154.35,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.6854,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16656.51,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 55138.79
+        },
+        {
+          "step": 151,
+          "budget_used": 86728.72,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6843,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16656.51,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 55713.15
+        },
+        {
+          "step": 152,
+          "budget_used": 87303.08,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6726,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16656.51,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 56287.51
+        },
+        {
+          "step": 153,
+          "budget_used": 87877.44,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.661,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16656.51,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 56861.87
+        },
+        {
+          "step": 154,
+          "budget_used": 88451.8,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6496,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16656.51,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 57436.24
+        },
+        {
+          "step": 155,
+          "budget_used": 89026.17,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6383,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16656.51,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 58010.6
+        },
+        {
+          "step": 156,
+          "budget_used": 89600.53,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6271,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16656.51,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 58584.96
+        },
+        {
+          "step": 157,
+          "budget_used": 90174.89,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6161,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 16656.51,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 59159.32
+        },
+        {
+          "step": 158,
+          "budget_used": 90749.25,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.6073,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 59159.32
+        },
+        {
+          "step": 159,
+          "budget_used": 91323.62,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6052,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13210.33,
+          "spend_tv_brand": 59733.69
+        },
+        {
+          "step": 160,
+          "budget_used": 91897.98,
+          "best_channel": "email",
+          "marginal_roi": 5.5965,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 59733.69
+        },
+        {
+          "step": 161,
+          "budget_used": 92472.34,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5944,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 60308.05
+        },
+        {
+          "step": 162,
+          "budget_used": 93046.7,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5837,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 60882.41
+        },
+        {
+          "step": 163,
+          "budget_used": 93621.06,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5732,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 61456.77
+        },
+        {
+          "step": 164,
+          "budget_used": 94195.43,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5628,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 62031.13
+        },
+        {
+          "step": 165,
+          "budget_used": 94769.79,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5525,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 62605.5
+        },
+        {
+          "step": 166,
+          "budget_used": 95344.15,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5423,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 63179.86
+        },
+        {
+          "step": 167,
+          "budget_used": 95918.51,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.5329,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 63179.86
+        },
+        {
+          "step": 168,
+          "budget_used": 96492.88,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5322,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 63754.22
+        },
+        {
+          "step": 169,
+          "budget_used": 97067.24,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5223,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 64328.58
+        },
+        {
+          "step": 170,
+          "budget_used": 97641.6,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5124,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 64902.95
+        },
+        {
+          "step": 171,
+          "budget_used": 98215.96,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5027,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 65477.31
+        },
+        {
+          "step": 172,
+          "budget_used": 98790.33,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.493,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 66051.67
+        },
+        {
+          "step": 173,
+          "budget_used": 99364.69,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4835,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 13784.7,
+          "spend_tv_brand": 66626.03
+        },
+        {
+          "step": 174,
+          "budget_used": 99939.05,
+          "best_channel": "email",
+          "marginal_roi": 5.4807,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 66626.03
+        },
+        {
+          "step": 175,
+          "budget_used": 100513.41,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.474,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 67200.4
+        },
+        {
+          "step": 176,
+          "budget_used": 101087.78,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4647,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 17805.23,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 67774.76
+        },
+        {
+          "step": 177,
+          "budget_used": 101662.14,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.4618,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18379.6,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 67774.76
+        },
+        {
+          "step": 178,
+          "budget_used": 102236.5,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4554,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18379.6,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 68349.12
+        },
+        {
+          "step": 179,
+          "budget_used": 102810.86,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4462,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18379.6,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 68923.48
+        },
+        {
+          "step": 180,
+          "budget_used": 103385.22,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4372,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18379.6,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 69497.85
+        },
+        {
+          "step": 181,
+          "budget_used": 103959.59,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4282,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18379.6,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 70072.21
+        },
+        {
+          "step": 182,
+          "budget_used": 104533.95,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4193,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18379.6,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 70646.57
+        },
+        {
+          "step": 183,
+          "budget_used": 105108.31,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4105,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18379.6,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 71220.93
+        },
+        {
+          "step": 184,
+          "budget_used": 105682.67,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4017,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18379.6,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 71795.29
+        },
+        {
+          "step": 185,
+          "budget_used": 106257.04,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.3938,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 71795.29
+        },
+        {
+          "step": 186,
+          "budget_used": 106831.4,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3931,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 72369.66
+        },
+        {
+          "step": 187,
+          "budget_used": 107405.76,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3845,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 72944.02
+        },
+        {
+          "step": 188,
+          "budget_used": 107980.12,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3761,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 73518.38
+        },
+        {
+          "step": 189,
+          "budget_used": 108554.49,
+          "best_channel": "email",
+          "marginal_roi": 5.3719,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 73518.38
+        },
+        {
+          "step": 190,
+          "budget_used": 109128.85,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3677,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 74092.74
+        },
+        {
+          "step": 191,
+          "budget_used": 109703.21,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3594,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 74667.11
+        },
+        {
+          "step": 192,
+          "budget_used": 110277.57,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3511,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 75241.47
+        },
+        {
+          "step": 193,
+          "budget_used": 110851.94,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3429,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 75815.83
+        },
+        {
+          "step": 194,
+          "budget_used": 111426.3,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3349,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 18953.96,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 76390.19
+        },
+        {
+          "step": 195,
+          "budget_used": 112000.66,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.3286,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 19528.32,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 76390.19
+        },
+        {
+          "step": 196,
+          "budget_used": 112575.02,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3268,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 19528.32,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 76964.56
+        },
+        {
+          "step": 197,
+          "budget_used": 113149.38,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3189,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 19528.32,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 77538.92
+        },
+        {
+          "step": 198,
+          "budget_used": 113723.75,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.311,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 19528.32,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 78113.28
+        },
+        {
+          "step": 199,
+          "budget_used": 114298.11,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3032,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 19528.32,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 78687.64
+        },
+        {
+          "step": 200,
+          "budget_used": 114872.47,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2955,
+          "spend_paid_search": 1148.72,
+          "spend_paid_social": 19528.32,
+          "spend_email": 14933.42,
+          "spend_tv_brand": 79262.01
+        }
+      ]
+    },
+    "plus_50pct": {
+      "total_budget": 143590.59,
+      "optimal_spend": {
+        "paid_search": 1435.91,
+        "paid_social": 22256.54,
+        "email": 16512.92,
+        "tv_brand": 103385.22
+      },
+      "weekly_revenue_lift": 328212.6,
+      "lift_pct": 47.98,
+      "history": [
+        {
+          "step": 1,
+          "budget_used": 717.95,
+          "best_channel": "email",
+          "marginal_roi": 58.0723,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 0.0,
+          "spend_email": 717.95,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 2,
+          "budget_used": 1435.91,
+          "best_channel": "paid_social",
+          "marginal_roi": 38.2144,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 717.95,
+          "spend_email": 717.95,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 3,
+          "budget_used": 2153.86,
+          "best_channel": "email",
+          "marginal_roi": 21.0481,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 717.95,
+          "spend_email": 1435.91,
+          "spend_tv_brand": 0.0
+        },
+        {
+          "step": 4,
+          "budget_used": 2871.81,
+          "best_channel": "tv_brand",
+          "marginal_roi": 18.217,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 717.95,
+          "spend_email": 1435.91,
+          "spend_tv_brand": 717.95
+        },
+        {
+          "step": 5,
+          "budget_used": 3589.76,
+          "best_channel": "paid_social",
+          "marginal_roi": 17.7172,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1435.91,
+          "spend_email": 1435.91,
+          "spend_tv_brand": 717.95
+        },
+        {
+          "step": 6,
+          "budget_used": 4307.72,
+          "best_channel": "email",
+          "marginal_roi": 15.8566,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 1435.91,
+          "spend_email": 2153.86,
+          "spend_tv_brand": 717.95
+        },
+        {
+          "step": 7,
+          "budget_used": 5025.67,
+          "best_channel": "paid_social",
+          "marginal_roi": 14.1297,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2153.86,
+          "spend_email": 2153.86,
+          "spend_tv_brand": 717.95
+        },
+        {
+          "step": 8,
+          "budget_used": 5743.62,
+          "best_channel": "email",
+          "marginal_roi": 13.2605,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2153.86,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 717.95
+        },
+        {
+          "step": 9,
+          "budget_used": 6461.58,
+          "best_channel": "tv_brand",
+          "marginal_roi": 12.8049,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2153.86,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 1435.91
+        },
+        {
+          "step": 10,
+          "budget_used": 7179.53,
+          "best_channel": "paid_social",
+          "marginal_roi": 12.2474,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 2871.81,
+          "spend_tv_brand": 1435.91
+        },
+        {
+          "step": 11,
+          "budget_used": 7897.48,
+          "best_channel": "email",
+          "marginal_roi": 11.6297,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 3589.76,
+          "spend_tv_brand": 1435.91
+        },
+        {
+          "step": 12,
+          "budget_used": 8615.44,
+          "best_channel": "tv_brand",
+          "marginal_roi": 11.4387,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 2871.81,
+          "spend_email": 3589.76,
+          "spend_tv_brand": 2153.86
+        },
+        {
+          "step": 13,
+          "budget_used": 9333.39,
+          "best_channel": "paid_social",
+          "marginal_roi": 11.0272,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3589.76,
+          "spend_email": 3589.76,
+          "spend_tv_brand": 2153.86
+        },
+        {
+          "step": 14,
+          "budget_used": 10051.34,
+          "best_channel": "tv_brand",
+          "marginal_roi": 10.6504,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3589.76,
+          "spend_email": 3589.76,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 15,
+          "budget_used": 10769.29,
+          "best_channel": "email",
+          "marginal_roi": 10.4834,
+          "spend_paid_search": 0.0,
+          "spend_paid_social": 3589.76,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 16,
+          "budget_used": 11487.25,
+          "best_channel": "paid_search",
+          "marginal_roi": 10.2399,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 3589.76,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 17,
+          "budget_used": 12205.2,
+          "best_channel": "paid_social",
+          "marginal_roi": 10.1488,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 4307.72,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 2871.81
+        },
+        {
+          "step": 18,
+          "budget_used": 12923.15,
+          "best_channel": "tv_brand",
+          "marginal_roi": 10.1063,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 4307.72,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 3589.76
+        },
+        {
+          "step": 19,
+          "budget_used": 13641.11,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.6956,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 4307.72,
+          "spend_email": 4307.72,
+          "spend_tv_brand": 4307.72
+        },
+        {
+          "step": 20,
+          "budget_used": 14359.06,
+          "best_channel": "email",
+          "marginal_roi": 9.6209,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 4307.72,
+          "spend_email": 5025.67,
+          "spend_tv_brand": 4307.72
+        },
+        {
+          "step": 21,
+          "budget_used": 15077.01,
+          "best_channel": "paid_social",
+          "marginal_roi": 9.4752,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 5025.67,
+          "spend_email": 5025.67,
+          "spend_tv_brand": 4307.72
+        },
+        {
+          "step": 22,
+          "budget_used": 15794.96,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.3683,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 5025.67,
+          "spend_email": 5025.67,
+          "spend_tv_brand": 5025.67
+        },
+        {
+          "step": 23,
+          "budget_used": 16512.92,
+          "best_channel": "tv_brand",
+          "marginal_roi": 9.0979,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 5025.67,
+          "spend_email": 5025.67,
+          "spend_tv_brand": 5743.62
+        },
+        {
+          "step": 24,
+          "budget_used": 17230.87,
+          "best_channel": "email",
+          "marginal_roi": 8.9414,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 5025.67,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 5743.62
+        },
+        {
+          "step": 25,
+          "budget_used": 17948.82,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.9361,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 5743.62
+        },
+        {
+          "step": 26,
+          "budget_used": 18666.78,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.8685,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 6461.58
+        },
+        {
+          "step": 27,
+          "budget_used": 19384.73,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.67,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 7179.53
+        },
+        {
+          "step": 28,
+          "budget_used": 20102.68,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.4955,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 5743.62,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 7897.48
+        },
+        {
+          "step": 29,
+          "budget_used": 20820.64,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.491,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 6461.58,
+          "spend_email": 5743.62,
+          "spend_tv_brand": 7897.48
+        },
+        {
+          "step": 30,
+          "budget_used": 21538.59,
+          "best_channel": "email",
+          "marginal_roi": 8.3883,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 6461.58,
+          "spend_email": 6461.58,
+          "spend_tv_brand": 7897.48
+        },
+        {
+          "step": 31,
+          "budget_used": 22256.54,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.3401,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 6461.58,
+          "spend_email": 6461.58,
+          "spend_tv_brand": 8615.44
+        },
+        {
+          "step": 32,
+          "budget_used": 22974.49,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.2004,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 6461.58,
+          "spend_email": 6461.58,
+          "spend_tv_brand": 9333.39
+        },
+        {
+          "step": 33,
+          "budget_used": 23692.45,
+          "best_channel": "paid_social",
+          "marginal_roi": 8.1151,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7179.53,
+          "spend_email": 6461.58,
+          "spend_tv_brand": 9333.39
+        },
+        {
+          "step": 34,
+          "budget_used": 24410.4,
+          "best_channel": "tv_brand",
+          "marginal_roi": 8.0736,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7179.53,
+          "spend_email": 6461.58,
+          "spend_tv_brand": 10051.34
+        },
+        {
+          "step": 35,
+          "budget_used": 25128.35,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.9578,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7179.53,
+          "spend_email": 6461.58,
+          "spend_tv_brand": 10769.29
+        },
+        {
+          "step": 36,
+          "budget_used": 25846.31,
+          "best_channel": "email",
+          "marginal_roi": 7.9266,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7179.53,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 10769.29
+        },
+        {
+          "step": 37,
+          "budget_used": 26564.26,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.8512,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7179.53,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 11487.25
+        },
+        {
+          "step": 38,
+          "budget_used": 27282.21,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.7916,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7897.48,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 11487.25
+        },
+        {
+          "step": 39,
+          "budget_used": 28000.17,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.7527,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7897.48,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 12205.2
+        },
+        {
+          "step": 40,
+          "budget_used": 28718.12,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.6612,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7897.48,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 12923.15
+        },
+        {
+          "step": 41,
+          "budget_used": 29436.07,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.5758,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7897.48,
+          "spend_email": 7179.53,
+          "spend_tv_brand": 13641.11
+        },
+        {
+          "step": 42,
+          "budget_used": 30154.02,
+          "best_channel": "email",
+          "marginal_roi": 7.5336,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 7897.48,
+          "spend_email": 7897.48,
+          "spend_tv_brand": 13641.11
+        },
+        {
+          "step": 43,
+          "budget_used": 30871.98,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.5092,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7897.48,
+          "spend_tv_brand": 13641.11
+        },
+        {
+          "step": 44,
+          "budget_used": 31589.93,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.4958,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7897.48,
+          "spend_tv_brand": 14359.06
+        },
+        {
+          "step": 45,
+          "budget_used": 32307.88,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.4206,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7897.48,
+          "spend_tv_brand": 15077.01
+        },
+        {
+          "step": 46,
+          "budget_used": 33025.84,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.3498,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7897.48,
+          "spend_tv_brand": 15794.96
+        },
+        {
+          "step": 47,
+          "budget_used": 33743.79,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.2828,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 8615.44,
+          "spend_email": 7897.48,
+          "spend_tv_brand": 16512.92
+        },
+        {
+          "step": 48,
+          "budget_used": 34461.74,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.2597,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 9333.39,
+          "spend_email": 7897.48,
+          "spend_tv_brand": 16512.92
+        },
+        {
+          "step": 49,
+          "budget_used": 35179.69,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.2193,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 9333.39,
+          "spend_email": 7897.48,
+          "spend_tv_brand": 17230.87
+        },
+        {
+          "step": 50,
+          "budget_used": 35897.65,
+          "best_channel": "email",
+          "marginal_roi": 7.1939,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 9333.39,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 17230.87
+        },
+        {
+          "step": 51,
+          "budget_used": 36615.6,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.159,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 9333.39,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 17948.82
+        },
+        {
+          "step": 52,
+          "budget_used": 37333.55,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.1016,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 9333.39,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 18666.78
+        },
+        {
+          "step": 53,
+          "budget_used": 38051.51,
+          "best_channel": "tv_brand",
+          "marginal_roi": 7.0468,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 9333.39,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 19384.73
+        },
+        {
+          "step": 54,
+          "budget_used": 38769.46,
+          "best_channel": "paid_social",
+          "marginal_roi": 7.037,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10051.34,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 19384.73
+        },
+        {
+          "step": 55,
+          "budget_used": 39487.41,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.9945,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10051.34,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 20102.68
+        },
+        {
+          "step": 56,
+          "budget_used": 40205.37,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.9445,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10051.34,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 20820.64
+        },
+        {
+          "step": 57,
+          "budget_used": 40923.32,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.8965,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10051.34,
+          "spend_email": 8615.44,
+          "spend_tv_brand": 21538.59
+        },
+        {
+          "step": 58,
+          "budget_used": 41641.27,
+          "best_channel": "email",
+          "marginal_roi": 6.8963,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10051.34,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 21538.59
+        },
+        {
+          "step": 59,
+          "budget_used": 42359.22,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.8504,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10051.34,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 22256.54
+        },
+        {
+          "step": 60,
+          "budget_used": 43077.18,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.8365,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10769.29,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 22256.54
+        },
+        {
+          "step": 61,
+          "budget_used": 43795.13,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.8061,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10769.29,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 22974.49
+        },
+        {
+          "step": 62,
+          "budget_used": 44513.08,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.7635,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10769.29,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 23692.45
+        },
+        {
+          "step": 63,
+          "budget_used": 45231.04,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.7225,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10769.29,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 24410.4
+        },
+        {
+          "step": 64,
+          "budget_used": 45948.99,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6829,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 10769.29,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 25128.35
+        },
+        {
+          "step": 65,
+          "budget_used": 46666.94,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.6547,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 25128.35
+        },
+        {
+          "step": 66,
+          "budget_used": 47384.89,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6446,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 11487.25,
+          "spend_email": 9333.39,
+          "spend_tv_brand": 25846.31
+        },
+        {
+          "step": 67,
+          "budget_used": 48102.85,
+          "best_channel": "email",
+          "marginal_roi": 6.6329,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 25846.31
+        },
+        {
+          "step": 68,
+          "budget_used": 48820.8,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.6076,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 26564.26
+        },
+        {
+          "step": 69,
+          "budget_used": 49538.75,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5719,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 27282.21
+        },
+        {
+          "step": 70,
+          "budget_used": 50256.71,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5372,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 28000.17
+        },
+        {
+          "step": 71,
+          "budget_used": 50974.66,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.5036,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 11487.25,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 28718.12
+        },
+        {
+          "step": 72,
+          "budget_used": 51692.61,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.4887,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12205.2,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 28718.12
+        },
+        {
+          "step": 73,
+          "budget_used": 52410.57,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4711,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12205.2,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 29436.07
+        },
+        {
+          "step": 74,
+          "budget_used": 53128.52,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4395,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12205.2,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 30154.02
+        },
+        {
+          "step": 75,
+          "budget_used": 53846.47,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.4088,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12205.2,
+          "spend_email": 10051.34,
+          "spend_tv_brand": 30871.98
+        },
+        {
+          "step": 76,
+          "budget_used": 54564.42,
+          "best_channel": "email",
+          "marginal_roi": 6.3975,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12205.2,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 30871.98
+        },
+        {
+          "step": 77,
+          "budget_used": 55282.38,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3789,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12205.2,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 31589.93
+        },
+        {
+          "step": 78,
+          "budget_used": 56000.33,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3499,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12205.2,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 32307.88
+        },
+        {
+          "step": 79,
+          "budget_used": 56718.28,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.3364,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 32307.88
+        },
+        {
+          "step": 80,
+          "budget_used": 57436.24,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.3216,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 33025.84
+        },
+        {
+          "step": 81,
+          "budget_used": 58154.19,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2941,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 33743.79
+        },
+        {
+          "step": 82,
+          "budget_used": 58872.14,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2673,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 34461.74
+        },
+        {
+          "step": 83,
+          "budget_used": 59590.09,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2412,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 35179.69
+        },
+        {
+          "step": 84,
+          "budget_used": 60308.05,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.2157,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 12923.15,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 35897.65
+        },
+        {
+          "step": 85,
+          "budget_used": 61026.0,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.1959,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 13641.11,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 35897.65
+        },
+        {
+          "step": 86,
+          "budget_used": 61743.95,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1908,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 13641.11,
+          "spend_email": 10769.29,
+          "spend_tv_brand": 36615.6
+        },
+        {
+          "step": 87,
+          "budget_used": 62461.91,
+          "best_channel": "email",
+          "marginal_roi": 6.1855,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 13641.11,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 36615.6
+        },
+        {
+          "step": 88,
+          "budget_used": 63179.86,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1665,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 13641.11,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 37333.55
+        },
+        {
+          "step": 89,
+          "budget_used": 63897.81,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1427,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 13641.11,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 38051.51
+        },
+        {
+          "step": 90,
+          "budget_used": 64615.77,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.1195,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 13641.11,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 38769.46
+        },
+        {
+          "step": 91,
+          "budget_used": 65333.72,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0968,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 13641.11,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 39487.41
+        },
+        {
+          "step": 92,
+          "budget_used": 66051.67,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0746,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 13641.11,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 40205.37
+        },
+        {
+          "step": 93,
+          "budget_used": 66769.62,
+          "best_channel": "paid_social",
+          "marginal_roi": 6.0658,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 40205.37
+        },
+        {
+          "step": 94,
+          "budget_used": 67487.58,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0529,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 40923.32
+        },
+        {
+          "step": 95,
+          "budget_used": 68205.53,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0317,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 41641.27
+        },
+        {
+          "step": 96,
+          "budget_used": 68923.48,
+          "best_channel": "tv_brand",
+          "marginal_roi": 6.0108,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 14359.06,
+          "spend_email": 11487.25,
+          "spend_tv_brand": 42359.22
+        },
+        {
+          "step": 97,
+          "budget_used": 69641.44,
+          "best_channel": "email",
+          "marginal_roi": 5.9933,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 14359.06,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 42359.22
+        },
+        {
+          "step": 98,
+          "budget_used": 70359.39,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9905,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 14359.06,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 43077.18
+        },
+        {
+          "step": 99,
+          "budget_used": 71077.34,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9705,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 14359.06,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 43795.13
+        },
+        {
+          "step": 100,
+          "budget_used": 71795.29,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9509,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 14359.06,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 44513.08
+        },
+        {
+          "step": 101,
+          "budget_used": 72513.25,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.9447,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 15077.01,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 44513.08
+        },
+        {
+          "step": 102,
+          "budget_used": 73231.2,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9317,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 15077.01,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 45231.04
+        },
+        {
+          "step": 103,
+          "budget_used": 73949.15,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.9128,
+          "spend_paid_search": 717.95,
+          "spend_paid_social": 15077.01,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 45948.99
+        },
+        {
+          "step": 104,
+          "budget_used": 74667.11,
+          "best_channel": "paid_search",
+          "marginal_roi": 5.9055,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15077.01,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 45948.99
+        },
+        {
+          "step": 105,
+          "budget_used": 75385.06,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8943,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15077.01,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 46666.94
+        },
+        {
+          "step": 106,
+          "budget_used": 76103.01,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8762,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15077.01,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 47384.89
+        },
+        {
+          "step": 107,
+          "budget_used": 76820.97,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8584,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15077.01,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 48102.85
+        },
+        {
+          "step": 108,
+          "budget_used": 77538.92,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8408,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15077.01,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 48820.8
+        },
+        {
+          "step": 109,
+          "budget_used": 78256.87,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.8317,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 48820.8
+        },
+        {
+          "step": 110,
+          "budget_used": 78974.82,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8237,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12205.2,
+          "spend_tv_brand": 49538.75
+        },
+        {
+          "step": 111,
+          "budget_used": 79692.78,
+          "best_channel": "email",
+          "marginal_roi": 5.818,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 49538.75
+        },
+        {
+          "step": 112,
+          "budget_used": 80410.73,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.8068,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 50256.71
+        },
+        {
+          "step": 113,
+          "budget_used": 81128.68,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7902,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 50974.66
+        },
+        {
+          "step": 114,
+          "budget_used": 81846.64,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7738,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 51692.61
+        },
+        {
+          "step": 115,
+          "budget_used": 82564.59,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7578,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 52410.57
+        },
+        {
+          "step": 116,
+          "budget_used": 83282.54,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.742,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 53128.52
+        },
+        {
+          "step": 117,
+          "budget_used": 84000.5,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7265,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 15794.96,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 53846.47
+        },
+        {
+          "step": 118,
+          "budget_used": 84718.45,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.7259,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 16512.92,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 53846.47
+        },
+        {
+          "step": 119,
+          "budget_used": 85436.4,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.7112,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 16512.92,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 54564.42
+        },
+        {
+          "step": 120,
+          "budget_used": 86154.35,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6961,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 16512.92,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 55282.38
+        },
+        {
+          "step": 121,
+          "budget_used": 86872.31,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6813,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 16512.92,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 56000.33
+        },
+        {
+          "step": 122,
+          "budget_used": 87590.26,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6668,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 16512.92,
+          "spend_email": 12923.15,
+          "spend_tv_brand": 56718.28
+        },
+        {
+          "step": 123,
+          "budget_used": 88308.21,
+          "best_channel": "email",
+          "marginal_roi": 5.6572,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 16512.92,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 56718.28
+        },
+        {
+          "step": 124,
+          "budget_used": 89026.17,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6524,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 16512.92,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 57436.24
+        },
+        {
+          "step": 125,
+          "budget_used": 89744.12,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6383,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 16512.92,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 58154.19
+        },
+        {
+          "step": 126,
+          "budget_used": 90462.07,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.6265,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 58154.19
+        },
+        {
+          "step": 127,
+          "budget_used": 91180.02,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6243,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 58872.14
+        },
+        {
+          "step": 128,
+          "budget_used": 91897.98,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.6106,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 59590.09
+        },
+        {
+          "step": 129,
+          "budget_used": 92615.93,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5971,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 60308.05
+        },
+        {
+          "step": 130,
+          "budget_used": 93333.88,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5837,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 61026.0
+        },
+        {
+          "step": 131,
+          "budget_used": 94051.84,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5706,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 61743.95
+        },
+        {
+          "step": 132,
+          "budget_used": 94769.79,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5576,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 62461.91
+        },
+        {
+          "step": 133,
+          "budget_used": 95487.74,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5449,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17230.87,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 63179.86
+        },
+        {
+          "step": 134,
+          "budget_used": 96205.7,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.5329,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 63179.86
+        },
+        {
+          "step": 135,
+          "budget_used": 96923.65,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5322,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 63897.81
+        },
+        {
+          "step": 136,
+          "budget_used": 97641.6,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5198,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 13641.11,
+          "spend_tv_brand": 64615.77
+        },
+        {
+          "step": 137,
+          "budget_used": 98359.55,
+          "best_channel": "email",
+          "marginal_roi": 5.509,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 64615.77
+        },
+        {
+          "step": 138,
+          "budget_used": 99077.51,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.5075,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 65333.72
+        },
+        {
+          "step": 139,
+          "budget_used": 99795.46,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4954,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 66051.67
+        },
+        {
+          "step": 140,
+          "budget_used": 100513.41,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4835,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 66769.62
+        },
+        {
+          "step": 141,
+          "budget_used": 101231.37,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4717,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 67487.58
+        },
+        {
+          "step": 142,
+          "budget_used": 101949.32,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.46,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 68205.53
+        },
+        {
+          "step": 143,
+          "budget_used": 102667.27,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4485,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 17948.82,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 68923.48
+        },
+        {
+          "step": 144,
+          "budget_used": 103385.22,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.4445,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 68923.48
+        },
+        {
+          "step": 145,
+          "budget_used": 104103.18,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4372,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 69641.44
+        },
+        {
+          "step": 146,
+          "budget_used": 104821.13,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4259,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 70359.39
+        },
+        {
+          "step": 147,
+          "budget_used": 105539.08,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4149,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 71077.34
+        },
+        {
+          "step": 148,
+          "budget_used": 106257.04,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.4039,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 71795.29
+        },
+        {
+          "step": 149,
+          "budget_used": 106974.99,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3931,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 72513.25
+        },
+        {
+          "step": 150,
+          "budget_used": 107692.94,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3824,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 14359.06,
+          "spend_tv_brand": 73231.2
+        },
+        {
+          "step": 151,
+          "budget_used": 108410.9,
+          "best_channel": "email",
+          "marginal_roi": 5.3719,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 73231.2
+        },
+        {
+          "step": 152,
+          "budget_used": 109128.85,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3719,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 73949.15
+        },
+        {
+          "step": 153,
+          "budget_used": 109846.8,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3614,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 18666.78,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 74667.11
+        },
+        {
+          "step": 154,
+          "budget_used": 110564.75,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.3609,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 74667.11
+        },
+        {
+          "step": 155,
+          "budget_used": 111282.71,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3511,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 75385.06
+        },
+        {
+          "step": 156,
+          "budget_used": 112000.66,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3409,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 76103.01
+        },
+        {
+          "step": 157,
+          "budget_used": 112718.61,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3308,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 76820.97
+        },
+        {
+          "step": 158,
+          "budget_used": 113436.57,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3209,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 77538.92
+        },
+        {
+          "step": 159,
+          "budget_used": 114154.52,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.311,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 78256.87
+        },
+        {
+          "step": 160,
+          "budget_used": 114872.47,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.3013,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 78974.82
+        },
+        {
+          "step": 161,
+          "budget_used": 115590.42,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2916,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 79692.78
+        },
+        {
+          "step": 162,
+          "budget_used": 116308.38,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2821,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 19384.73,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 80410.73
+        },
+        {
+          "step": 163,
+          "budget_used": 117026.33,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.2816,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 80410.73
+        },
+        {
+          "step": 164,
+          "budget_used": 117744.28,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2726,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 81128.68
+        },
+        {
+          "step": 165,
+          "budget_used": 118462.24,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2633,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 81846.64
+        },
+        {
+          "step": 166,
+          "budget_used": 119180.19,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2541,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 82564.59
+        },
+        {
+          "step": 167,
+          "budget_used": 119898.14,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2449,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15077.01,
+          "spend_tv_brand": 83282.54
+        },
+        {
+          "step": 168,
+          "budget_used": 120616.1,
+          "best_channel": "email",
+          "marginal_roi": 5.2446,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 83282.54
+        },
+        {
+          "step": 169,
+          "budget_used": 121334.05,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2359,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 84000.5
+        },
+        {
+          "step": 170,
+          "budget_used": 122052.0,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2269,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 84718.45
+        },
+        {
+          "step": 171,
+          "budget_used": 122769.95,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2181,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 85436.4
+        },
+        {
+          "step": 172,
+          "budget_used": 123487.91,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2093,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20102.68,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 86154.35
+        },
+        {
+          "step": 173,
+          "budget_used": 124205.86,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.2062,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 86154.35
+        },
+        {
+          "step": 174,
+          "budget_used": 124923.81,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.2006,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 86872.31
+        },
+        {
+          "step": 175,
+          "budget_used": 125641.77,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.192,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 87590.26
+        },
+        {
+          "step": 176,
+          "budget_used": 126359.72,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1835,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 88308.21
+        },
+        {
+          "step": 177,
+          "budget_used": 127077.67,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.175,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 89026.17
+        },
+        {
+          "step": 178,
+          "budget_used": 127795.63,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1667,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 89744.12
+        },
+        {
+          "step": 179,
+          "budget_used": 128513.58,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1584,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 90462.07
+        },
+        {
+          "step": 180,
+          "budget_used": 129231.53,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1502,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 91180.02
+        },
+        {
+          "step": 181,
+          "budget_used": 129949.48,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1421,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 20820.64,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 91897.98
+        },
+        {
+          "step": 182,
+          "budget_used": 130667.44,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.1345,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 91897.98
+        },
+        {
+          "step": 183,
+          "budget_used": 131385.39,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1341,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 92615.93
+        },
+        {
+          "step": 184,
+          "budget_used": 132103.34,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1261,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 15794.96,
+          "spend_tv_brand": 93333.88
+        },
+        {
+          "step": 185,
+          "budget_used": 132821.3,
+          "best_channel": "email",
+          "marginal_roi": 5.1259,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 93333.88
+        },
+        {
+          "step": 186,
+          "budget_used": 133539.25,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1182,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 94051.84
+        },
+        {
+          "step": 187,
+          "budget_used": 134257.2,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1104,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 94769.79
+        },
+        {
+          "step": 188,
+          "budget_used": 134975.15,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.1027,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 95487.74
+        },
+        {
+          "step": 189,
+          "budget_used": 135693.11,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.095,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 96205.7
+        },
+        {
+          "step": 190,
+          "budget_used": 136411.06,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.0874,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 96923.65
+        },
+        {
+          "step": 191,
+          "budget_used": 137129.01,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.0798,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 97641.6
+        },
+        {
+          "step": 192,
+          "budget_used": 137846.97,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.0724,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 21538.59,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 98359.55
+        },
+        {
+          "step": 193,
+          "budget_used": 138564.92,
+          "best_channel": "paid_social",
+          "marginal_roi": 5.0662,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 22256.54,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 98359.55
+        },
+        {
+          "step": 194,
+          "budget_used": 139282.87,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.065,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 22256.54,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 99077.51
+        },
+        {
+          "step": 195,
+          "budget_used": 140000.83,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.0576,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 22256.54,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 99795.46
+        },
+        {
+          "step": 196,
+          "budget_used": 140718.78,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.0503,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 22256.54,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 100513.41
+        },
+        {
+          "step": 197,
+          "budget_used": 141436.73,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.0431,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 22256.54,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 101231.37
+        },
+        {
+          "step": 198,
+          "budget_used": 142154.68,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.036,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 22256.54,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 101949.32
+        },
+        {
+          "step": 199,
+          "budget_used": 142872.64,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.0289,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 22256.54,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 102667.27
+        },
+        {
+          "step": 200,
+          "budget_used": 143590.59,
+          "best_channel": "tv_brand",
+          "marginal_roi": 5.0218,
+          "spend_paid_search": 1435.91,
+          "spend_paid_social": 22256.54,
+          "spend_email": 16512.92,
+          "spend_tv_brand": 103385.22
+        }
+      ]
+    }
+  }
+}

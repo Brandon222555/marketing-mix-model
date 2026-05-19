@@ -1,7 +1,6 @@
 # Marketing Mix Model (MMM)
 
-> Multi-channel revenue attribution + budget optimizer for a B2B SaaS company.
-> Built to demonstrate skills relevant to **Ramp Senior Data Scientist · Growth**.
+> A B2B SaaS company was spending $95K/week across 4 marketing channels with no visibility into which channels were actually driving revenue. Ridge regression attribution revealed **email was generating 11.6x ROI while receiving only 5% of budget**. Reallocating the same $95K projected **+$76K/week (+11.2%) in incremental revenue** — no additional spend required.
 
 ---
 
